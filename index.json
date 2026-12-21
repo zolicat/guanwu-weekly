@@ -1,0 +1,2552 @@
+{
+ "issues": {
+  "2021-07-04": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1625137238000,
+     "id": "net-c42f2106837a428eeee49980",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2021/06/carlos-castanheira-architects-saya-park-art-pavilion-architecture-south-korea_dezeen_sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/06/carlos-castanheira-architects-saya-park-art-pavilion-architecture-south-korea_dezeen_2364_col_1-852x1145.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/06/carlos-castanheira-architects-saya-park-art-pavilion-architecture-south-korea_dezeen_2364_col_9-852x1081.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/06/carlos-castanheira-architects-saya-park-art-pavilion-architecture-south-korea_dezeen_2364_col_10-852x1077.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/06/carlos-castanheira-architects-saya-park-art-pavilion-architecture-south-korea_dezeen-852x1278.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/06/carlos-castanheira-architects-saya-park-art-pavilion-architecture-south-korea_dezeen_2364_col_15-852x1213.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/06/carlos-castanheira-architects-saya-park-art-pavilion-architecture-south-korea_dezeen_2364_col_4-852x1278.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/06/carlos-castanheira-architects-saya-park-art-pavilion-architecture-south-korea_dezeen_2364_col_5-852x693.jpg"
+     ],
+     "link": "https://www.dezeen.com/2021/07/01/saya-park-art-pavilion-alvaro-siza-castanheira-architects-south-korea-architecture",
+     "source": 4,
+     "tags": "all · Architecture · Instagram · Concrete · Exhibition design · South Korea · Álvaro Siza · Cultural buildings · Public and leisure · Cultural · Carlos Castanheira",
+     "title": "Álvaro Siza and Carlos Castanheira Architects place concrete art pavilion atop hill in South Korea"
+    },
+    {
+     "area": "stage",
+     "at": 1625148058000,
+     "id": "net-8db523ac46731bd1614d7732",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2021/06/Prostoria_dezeen_2364_col_0-3-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/06/Prostoria_dezeen_2364_col_6-1-852x512.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/06/Prostoria_dezeen_2364_col_0-2-852x511.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/07/Exhibition_dezeen_2364_col_0-852x530.jpg"
+     ],
+     "link": "https://www.dezeen.com/2021/07/01/prostoria-revisiting-factory-exhibition",
+     "source": 4,
+     "tags": "all · Design · Installations · Promotions · Exhibition design · Exhibitions · Prostoria",
+     "title": "Prostoria holds Revisiting Factory exhibition in response to cancelled furniture fairs"
+    }
+   ],
+   "guide": "观察展品之间的空处。假如两个人逆向经过，在哪里会主动让路？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "在两个展品之间添一道矮墙，画出新的观看顺序。",
+   "title": "展线与观众"
+  },
+  "2021-11-28": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1637776833000,
+     "id": "net-06b39e476029303537b4aa5a",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2021/11/faith-liberty-discovery-center-local-projects-dezeen-awards-2021-exhibition-design_dezeen_2364_col_sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/11/faith-liberty-discovery-center-local-projects-dezeen-awards-2021-exhibition-design_dezeen_2364_col_2-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/11/faith-liberty-discovery-center-local-projects-dezeen-awards-2021-exhibition-design_dezeen_2364_col_5-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/11/faith-liberty-discovery-center-local-projects-dezeen-awards-2021-exhibition-design_dezeen_2364_col_0-852x1277.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/11/faith-liberty-discovery-center-local-projects-dezeen-awards-2021-exhibition-design_dezeen_2364_col_15-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/11/faith-liberty-discovery-center-local-projects-dezeen-awards-2021-exhibition-design_dezeen_2364_col_1-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/11/faith-liberty-discovery-center-local-projects-dezeen-awards-2021-exhibition-design_dezeen_2364_col_16-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/11/faith-liberty-discovery-center-local-projects-dezeen-awards-2021-exhibition-design_dezeen_2364_col_4-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/11/no-show-youssofzay-and-hart-exhibition-design-sq-3-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/11/faith-liberty-discovery-center-local-projects-dezeen-awards-2021-exhibition-design_dezeen_2364_col_12-852x568.jpg"
+     ],
+     "link": "https://www.dezeen.com/2021/11/24/faith-and-liberty-discovery-center-philadelphia-local-projects-exhibition-design",
+     "source": 4,
+     "tags": "all · Design · Slideshows · USA · Exhibition design · Exhibitions · Philadelphia · Pennsylvania",
+     "title": "Local Projects uses light to guide visitors at Faith and Liberty Discovery Center"
+    },
+    {
+     "area": "stage",
+     "at": 1638079245000,
+     "id": "net-6dc04bb3450b35ca272829ed",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2021/11/resource-lanza-atelier-exhibition-design_dezeen_2364_col_sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/11/resource-lanza-atelier-exhibition-design_dezeen_2364_col_15-852x1198.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/11/resource-lanza-atelier-exhibition-design_dezeen_2364_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/11/resource-lanza-atelier-exhibition-design_dezeen_2364_col_10-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2018/10/parque-lincoln-pavilion-to-lanza-atelier-alberto-oderiz-design-week-mexico-2018_dezeen_2364_col_3-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/11/resource-lanza-atelier-exhibition-design_dezeen_2364_col_8-852x668.jpg"
+     ],
+     "link": "https://www.dezeen.com/2021/11/28/lanza-atelier-manhattan-exhibition-recyclable-furniture",
+     "source": 4,
+     "tags": "all · Design · Slideshows · Furniture · Plywood · Exhibition design · Exhibitions · Demountable architecture · New York · Lanza Atelier",
+     "title": "Lanza Atelier fills Re-Source exhibition with demountable furniture for visitors to take home"
+    }
+   ],
+   "guide": "观察展品之间的空处。假如两个人逆向经过，在哪里会主动让路？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "在两个展品之间添一道矮墙，画出新的观看顺序。",
+   "title": "展线与观众"
+  },
+  "2023-11-19": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1700125228000,
+     "id": "net-9f21fa26c294672b59994046",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2023/11/flow-exhibition_daisuke-yamamoto_dezeen_sq1-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/10/flow-exhibition_daisuke-yamamoto_dezeen_2364_col_8-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/10/flow-exhibition_daisuke-yamamoto_dezeen_2364_col_11-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/10/flow-exhibition_daisuke-yamamoto_dezeen_2364_col_14-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/10/flow-exhibition_daisuke-yamamoto_dezeen_2364_col_21-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/04/milan-design-week-2023-trends_dezeen_2364_ss_3-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/10/flow-exhibition_daisuke-yamamoto_dezeen_2364_col_2-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/10/flow-exhibition_daisuke-yamamoto_dezeen_2364_col_3-852x568.jpg"
+     ],
+     "link": "https://www.dezeen.com/2023/11/16/daisuke-yamamoto-flow-recycled-steel-chairs-future-landfill-exhibition-milan",
+     "source": 4,
+     "tags": "all · Interiors · Design · Chairs · Italy · Milan · Steel · Exhibition design · Exhibitions · Milan design week · Recycling · Dropcity",
+     "title": "Daisuke Yamamoto presents recycled steel chairs under Milan railway arch"
+    },
+    {
+     "area": "stage",
+     "at": 1700028017000,
+     "id": "net-cdaa39934b03a93b6235fe05",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2023/11/sq-ddock-fabrique-des-lumieres-amsterdam_dezeen_2364_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/11/ddock-fabrique-des-lumieres-amsterdam_dezeen_2364_col_4-852x639.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/11/ddock-fabrique-des-lumieres-amsterdam_dezeen_2364_col_9-852x639.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/11/ddock-fabrique-des-lumieres-amsterdam_dezeen_2364_col_15-852x639.jpg",
+      "https://static-2026.dezeen.com/uploads/2018/08/paris-atelier-lights-digital-fine-art-museum-design_dezeen_sq-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/11/ddock-fabrique-des-lumieres-amsterdam_dezeen_2364_col_14-852x639.jpg"
+     ],
+     "link": "https://www.dezeen.com/2023/11/15/d-dock-westergasfabriek-fabrique-des-lumieres-amsterdam",
+     "source": 4,
+     "tags": "all · Interiors · Amsterdam · Netherlands · Exhibition design · Exhibitions · Art centres",
+     "title": "D/Dock creates immersive exhibition space inside 19th-century Amsterdam gasworks"
+    }
+   ],
+   "guide": "观察展品之间的空处。假如两个人逆向经过，在哪里会主动让路？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "在两个展品之间添一道矮墙，画出新的观看顺序。",
+   "title": "展线与观众"
+  },
+  "2024-07-14": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1720515650000,
+     "id": "net-0ffdcdb40d292fa5454d54ba",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2024/07/sq2-shangri-la-arrivals-glastonbury-festival-design-architecture_dezeen_2364_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/shangri-la-arrivals-glastonbury-festival-design-architecture_dezeen_2364_col_17-852x1278.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/hero2-shangri-la-arrivals-glastonbury-festival-design-architecture_dezeen_2364_col_0-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/shangri-la-arrivals-glastonbury-festival-design-architecture_dezeen_2364_col_2-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/shangri-la-arrivals-glastonbury-festival-design-architecture_dezeen_2364_col_3-852x1278.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/shangri-la-arrivals-glastonbury-festival-design-architecture_dezeen_2364_col_0-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/shangri-la-arrivals-glastonbury-festival-design-architecture_dezeen_2364_col_20-852x1281.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/sqglastonbury-reclaimed-stages_dezeen_2364_col_0-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/shangri-la-arrivals-glastonbury-festival-design-architecture_dezeen_2364_col_32-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/shangri-la-arrivals-glastonbury-festival-design-architecture_dezeen_2364_col_27-852x567.jpg"
+     ],
+     "link": "https://www.dezeen.com/2024/07/09/arrivals-stage-shangri-la-glastonbury",
+     "source": 3,
+     "tags": "all · Design · Installations · Interiors · Music · Set and stage design · Music festivals · Nightclubs · Glastonbury · Tropical modernism",
+     "title": "Pulp sci-fi and tropical modernism inform Glastonbury's first dedicated South Asian stage"
+    },
+    {
+     "area": "stage",
+     "at": 1720501205000,
+     "id": "net-71015de93452d6290e32feb4",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2024/06/people-places-and-things-bunny-christie-set-design-sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/people-places-and-things-set-design-bunny-christie-play_dezeen_2364_col_0-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/people-places-things-bunny-christie-set-design_dezeen_2364_col_0-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/people-places-and-things-set-design-bunny-christie-play_dezeen_2364_col_10-852x394.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/people-places-and-things-set-design-bunny-christie-play_dezeen_2364_col_4-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/people-places-and-things-set-design-bunny-christie-play_dezeen_2364_col_17-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/people-places-and-things-set-design-bunny-christie-play_dezeen_2364_col_12-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/03/standing-at-the-skys-edge-park-hill-musical-set-design-johan-persson_dezeen_2364_sq-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/people-places-and-things-set-design-bunny-christie-play_dezeen_2364_col_6-852x568.jpg"
+     ],
+     "link": "https://www.dezeen.com/2024/07/09/bunny-christie-people-places-things-set-design",
+     "source": 3,
+     "tags": "all · Design · London · Theatres · Tiles · Set and stage design",
+     "title": "Bunny Christie's People, Places and Things set symbolises protagonist's \"dislocation with reality\""
+    }
+   ],
+   "guide": "观察展品之间的空处。假如两个人逆向经过，在哪里会主动让路？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "在两个展品之间添一道矮墙，画出新的观看顺序。",
+   "title": "展线与观众"
+  },
+  "2024-09-08": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1725443100000,
+     "id": "net-05c62bf45628235b243841c7",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2024/09/sq-alien-romulus-production-design-naaman-marshall_dezeen_2364_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/08/alien-romulus-production-design-naaman-marshall_dezeen_2364_col_69-852x478.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/08/alien-romulus-production-design-naaman-marshall_dezeen_2364_col_68-852x478.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/08/alien-romulus-production-design-naaman-marshall_dezeen_2364_col_12-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/08/alien-romulus-production-design-naaman-marshall_dezeen_2364_col_27-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/08/alien-romulus-production-design-naaman-marshall_dezeen_2364_col_31-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/08/alien-romulus-production-design-naaman-marshall_dezeen_2364_col_22-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/08/alien-romulus-production-design-naaman-marshall_dezeen_2364_col_47-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/08/alien-romulus-production-design-naaman-marshall_dezeen_2364_col_33-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/03/dune-part-two-patrice-vermette-production-design-sets_dezeen_2364_col_sq-191x191.jpg"
+     ],
+     "link": "https://www.dezeen.com/2024/09/04/alien-romulus-production-design-naaman-marshall",
+     "source": 3,
+     "tags": "all · Design · Set and stage design · Film",
+     "title": "Production designer Naaman Marshall adopted \"utilitarian\" approach for Alien: Romulus"
+    },
+    {
+     "area": "stage",
+     "at": 1725442233000,
+     "id": "net-575a4f2d3cc5f4cb532abf9e",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2024/09/cd-rally-agnes-stage-cake-architecture_dezeen_2364_col_1_dezeen_2364_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/09/c-rally-agnes-stage-cake-architecture_dezeen_2364_col_1_dezeen_2364_col_1-852x567.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/09/rally-agnes-stage-cake-architecture_dezeen_2364_col_17-852x639.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/09/rally-agnes-stage-cake-architecture_dezeen_2364_col_22-852x1136.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/09/rally-agnes-stage-cake-architecture_dezeen_2364_col_21-852x639.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/12/a-bar-with-shapes-for-a-name-cake-architecture-sq2-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/09/rally-agnes-stage-cake-architecture_dezeen_2364_col_2-852x1278.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/09/rally-agnes-stage-cake-architecture_dezeen_2364_col_10-852x1278.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/09/c-rally-agnes-stage-cake-architecture_dezeen_2364_col_1_dezeen_2364_col_0-852x567.jpg"
+     ],
+     "link": "https://www.dezeen.com/2024/09/04/rally-festival-agnes-stage-cake-architecture",
+     "source": 3,
+     "tags": "all · Architecture · London · Fibreglass · UK · Set and stage design · Scaffolding · Music festivals · Demountable architecture · Cake Architecture",
+     "title": "Cake Architecture \"exposes the guts\" of Rally festival with demountable fibreglass stage"
+    }
+   ],
+   "guide": "先找出镜头外的空间线索。门洞、被切掉的墙面和暗场，分别暗示了怎样的环境？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "把场景拆成三层纸景，前景左右移动两次，各拍一张照片。",
+   "title": "台前与幕后"
+  },
+  "2025-03-16": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1741687256000,
+     "id": "net-28ac6a0fe7e9c9b512f218d4",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/03/sq-severance-production-design-jeremy-hindle_dezeen_2364_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/severance-production-design-jeremy-hindle_dezeen_2364_col_10-1-852x351.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/severance-production-design-jeremy-hindle_dezeen_2364_col_2-2-852x354.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/severance-production-design-jeremy-hindle_dezeen_2364_col_5-2-852x351.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/severance-production-design-jeremy-hindle-apple_dezeen_2364_col_0-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/severance-production-design-jeremy-hindle_dezeen_2364_col_1-1-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/12/brutalist-brady-corbet-judy-becker-set-design_dezeen_2364_col_sq5-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/severance-production-design-jeremy-hindle_dezeen_2364_col_0-1-852x555.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/severance-production-design-jeremy-hindle_dezeen_2364_col_7-1-852x351.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/severance-production-design-jeremy-hindle_dezeen_2364_col_9-1-852x568.jpg"
+     ],
+     "link": "https://www.dezeen.com/2025/03/11/severance-production-design-jeremy-hindle",
+     "source": 3,
+     "tags": "all · Architecture · Interiors · Highlights · Office architecture · Set and stage design · Office interiors",
+     "title": "\"Offices now are so uncreative\" says Severance production designer Jeremy Hindle"
+    },
+    {
+     "area": "stage",
+     "at": 1741603819000,
+     "id": "net-702d4b03d90184e2eef0de6e",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/03/c-sabrina-carpenter-stufish-set_dezeen_2364_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/sabrina-carpenter-stufish-set_dezeen_2364_col_4-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/sabrina-carpenter-stufish-set_dezeen_2364_col_3-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/sabrina-carpenter-stufish-set_dezeen_2364_col_7-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/08/sq-stufish-lana-del-rey-reading-and-leeds-festival_dezeen_2364_col_1-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/sabrina-carpenter-stufish-set_dezeen_2364_col_2-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/sabrina-carpenter-stufish-set_dezeen_2364_col_5-852x568.jpg"
+     ],
+     "link": "https://www.dezeen.com/2025/03/10/sabrina-carpenter-short-n-sweet-set-stufish",
+     "source": 3,
+     "tags": "all · Design · Set and stage design · Stufish",
+     "title": "Stufish develops distinctive \"Sabrina Carpenter architecture\" for Short n' Sweet tour"
+    }
+   ],
+   "guide": "把照片转为灰阶。最亮的部分在空间尽头，还是在触手可及的桌面？沿着亮暗交界寻找空间的深度。 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "给同一张草图画两种光源位置，比较哪一版显得更宽。",
+   "title": "光怎样改变尺度"
+  },
+  "2025-06-22": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1750324520000,
+     "id": "net-e067ad3d3ca1cfa7554f1407",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/06/adriatic-sound-festival-stufish-stage-italy-fano-sq_dezeen_2364_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/adriatic-sound-festival-stufish-stage-italy-fano_dezeen_2364_col_5-852x554.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/adriatic-sound-festival-stufish-stage-italy-fano_dezeen_2364_col_7-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/adriatic-sound-festival-stufish-stage-italy-fano_dezeen_2364_col_4-852x598.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/adriatic-sound-festival-stufish-stage-italy-fano_dezeen_2364_col_1-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/adriatic-sound-festival-stufish-stage-italy-fano_dezeen_2364_col_16-852x572.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/adriatic-sound-festival-stufish-stage-italy-fano_dezeen_2364_col_11-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/adriatic-sound-festival-stufish-stage-italy-fano_dezeen_2364_col_13-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/sqglastonbury-reclaimed-stages_dezeen_2364_col_0-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/adriatic-sound-festival-stufish-stage-italy-fano_dezeen_2364_col_0-852x239.jpg"
+     ],
+     "link": "https://www.dezeen.com/2025/06/19/adriatic-sound-festival-stufish-temple-stage",
+     "source": 3,
+     "tags": "all · Architecture · Italy · Set and stage design · Mirrored buildings · Music festivals · Stufish · Arches · Mesh",
+     "title": "Stufish builds dance-music colosseum for Adriatic Sound Festival"
+    },
+    {
+     "area": "stage",
+     "at": 1750266012000,
+     "id": "net-be0d09a38237e97a92304e72",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/06/murderbot-pneuhaus-sue-chan-apple_dezeen_2364_sq-1-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/murderbot-pneuhaus-sue-chan-apple_dezeen_2364_col_2-852x356.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/sq-severance-production-design-jeremy-hindle_dezeen_2364_col_0-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/murderbot-pneuhaus-sue-chan-apple_dezeen_2364_col_1-852x356.jpg"
+     ],
+     "link": "https://www.dezeen.com/2025/06/18/pneuhaus-sue-chan-murderbot-inflatable-cushions",
+     "source": 3,
+     "tags": "all · Design · USA · Inflatables · Apple · Set and stage design · Inflatable architecture",
+     "title": "Pneuhaus innovates inflatable panelling for extraterrestrial buildings in Murderbot series"
+    }
+   ],
+   "guide": "先找出镜头外的空间线索。门洞、被切掉的墙面和暗场，分别暗示了怎样的环境？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "把场景拆成三层纸景，前景左右移动两次，各拍一张照片。",
+   "title": "台前与幕后"
+  },
+  "2025-06-29": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1751014950000,
+     "id": "net-f12fd112ffea41a693da78ca",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/06/sunflower-sound-system-glastonbury-mycelium_dezeen_2364_col_sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/sunflower-sound-system-glastonbury-mycelium_dezeen_2364_col_28-852x1281.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/sunflower-sound-system-glastonbury-mycelium_dezeen_2364_col_16-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/sunflower-sound-system-glastonbury-mycelium_dezeen_2364_col_0-852x1281.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/sunflower-sound-system-glastonbury-mycelium_dezeen_2364_col_6-852x1278.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/sunflower-sound-system-glastonbury-mycelium_dezeen_2364_col_19-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/sq3-aifunghi-3-days-of-design_dezeen_2364_col_0-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/sunflower-sound-system-glastonbury-mycelium_dezeen_2364_col_1-852x1281.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/sunflower-sound-system-glastonbury-mycelium_dezeen_2364_col_3-852x1281.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/sunflower-sound-system-glastonbury-mycelium_dezeen_2364_col_21-852x568.jpg"
+     ],
+     "link": "https://www.dezeen.com/2025/06/27/glastonbury-sunflower-sound-system-mycelium-insulation",
+     "source": 3,
+     "tags": "all · Design · UK · Set and stage design · Music festivals · Acoustic products · Sound · Mycelium · Glastonbury",
+     "title": "Glastonbury unveils \"first-of-its-kind\" mycelium-insulated stage"
+    },
+    {
+     "area": "stage",
+     "at": 1750834831000,
+     "id": "net-037bfb75ceedec37ff04c42a",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/06/aau-anastas-treasures-from-gaza-exhibition-design_dezeen_2364_sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/aau-anastas-treasures-from-gaza-exhibition-design_dezeen_2364_col_6-852x544.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/aau-anastas-treasures-from-gaza-exhibition-design_dezeen_2364_col_11-852x1277.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/aau-anastas-treasures-from-gaza-exhibition-design_dezeen_2364_col_9-852x1277.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/05/eyal-weizman-forensic-architecture-sq_dezeen_1704_col_0-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/aau-anastas-treasures-from-gaza-exhibition-design_dezeen_2364_col_7-852x1277.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/aau-anastas-treasures-from-gaza-exhibition-design_dezeen_2364_col_1-852x1277.jpg"
+     ],
+     "link": "https://www.dezeen.com/2025/06/25/aau-anastas-treasures-rescued-from-gaza-exhibition-design",
+     "source": 4,
+     "tags": "all · Interiors · Design · Highlights · France · Paris · Storage · Exhibition design · Exhibitions · Palestine · AAU Anastas · Gaza",
+     "title": "AAU Anastas creates exhibition design for show of Palestinian antiquities"
+    },
+    {
+     "area": "stage",
+     "at": 1751019342000,
+     "id": "net-e24bb2996d54e679c156e00b",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/06/sq-glastonbury-2025-highlights-b_dezeen_2364_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/sq2-shangri-la-arrivals-glastonbury-festival-design-architecture_dezeen_2364_col_0-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/glastonbury-2025-highlights-b_dezeen_2364_col_1-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/glastonbury-2025-highlights-b_dezeen_2364_col_7-852x1281.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/e-glastonbury-2025-highlights-b_dezeen_2364_col_0-852x639.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/glastonbury-2025-highlights-b_dezeen_2364_col_5-852x1279.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/f-glastonbury-2025-highlights-b_dezeen_2364_col_0-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/glastonbury-2025-highlights-b_dezeen_2364_col_13-852x1278.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/glastonbury-2025-architecture-design-installations_wool_dezeen_2364_col_0-852x567.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/g-glastonbury-2025-highlights-b_dezeen_2364_col_0-852x609.jpg"
+     ],
+     "link": "https://www.dezeen.com/2025/06/27/glastonbury-2025-architecture-design-installations",
+     "source": 3,
+     "tags": "all · Architecture · Design · Installations · Highlights · UK · Set and stage design · Music festivals · Glastonbury",
+     "title": "Eight unmissable architecture and design highlights at Glastonbury 2025"
+    }
+   ],
+   "guide": "先找出镜头外的空间线索。门洞、被切掉的墙面和暗场，分别暗示了怎样的环境？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "把场景拆成三层纸景，前景左右移动两次，各拍一张照片。",
+   "title": "台前与幕后"
+  },
+  "2025-07-13": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1752228918000,
+     "id": "net-a27f0f617d06aaf20143c4df",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/07/love-island-usa-set-design_dezeen_2364_sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/07/love-island-usa-set-design_dezeen_2364_col_6-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/07/love-island-usa-set-design_dezeen_2364_col_11-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/07/love-island-usa-set-design_dezeen_2364_col_17-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/07/love-island-usa-set-design_dezeen_2364_col_2-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/07/love-island-usa-set-design_dezeen_2364_col_9-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/07/love-island-usa-set-design_dezeen_2364_col_8-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/09/sq-mtv-vmas-2024-matt-steinbrenner-design-stage-set-architecture-inflatables-new-york_dezeen_2364_col_4-1704x1136-1-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/07/love-island-usa-set-design_dezeen_2364_col_15-852x568.jpg"
+     ],
+     "link": "https://www.dezeen.com/2025/07/11/love-island-usa-villa-set-design",
+     "source": 3,
+     "tags": "all · Interiors · Design · USA · Cameras · Set and stage design · Televisions · Film",
+     "title": "Cameras were \"also the client\" for Love Island USA villa"
+    },
+    {
+     "area": "stage",
+     "at": 1752210027000,
+     "id": "net-ae8192e8a236525a9f9eff71",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/07/louis-vuitton-pompidou-show-snakes-ladders-board-bijoy-jain_dezeen_2364_sq_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/07/louis-vuitton-pompidou-show-snakes-ladders-board-bijoy-jain_dezeen_2364_col_0-852x1065.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/07/louis-vuitton-pompidou-show-snakes-ladders-board-bijoy-jain_dezeen_2364_col_1-852x1065.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/11/louis-vuitton-flagship-oma-new-york-city_dezeen_2364_sq-1-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/07/louis-vuitton-pompidou-show-snakes-ladders-board-bijoy-jain_dezeen_2364_col_2-852x1065.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/06/amo-prada-menswear-show-spring-summer-2025_dezeen_2364_col_sq2-191x191.jpg"
+     ],
+     "link": "https://www.dezeen.com/2025/07/11/louis-vuitton-pompidou-show-snakes-ladders-board-bijoy-jain",
+     "source": 3,
+     "tags": "all · Design · Highlights · Fashion · Louis Vuitton · Centre Pompidou · Set and stage design · Pharrell Williams · Studio Mumbai",
+     "title": "Giant snakes and ladders board designed as \"perfect metaphor for life\" at Louis Vuitton Pompidou show"
+    }
+   ],
+   "guide": "先找出镜头外的空间线索。门洞、被切掉的墙面和暗场，分别暗示了怎样的环境？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "把场景拆成三层纸景，前景左右移动两次，各拍一张照片。",
+   "title": "台前与幕后"
+  },
+  "2025-10-05": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1759139107000,
+     "id": "net-2059c703fc7e07ff0b491a9a",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/09/open-architecture-interview-chinese-sustainability-_dezeen_1704_col_4-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/09/open-architecture-interview-chinese-sustainability-_dezeen_1704_col_1-852x1065.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/09/open-architecture-interview-chinese-sustainability-_dezeen_1704_col_0-852x630.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/09/open-architecture-interview-chinese-sustainability-_dezeen_1704_col_3-852x1065.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/02/o-office-architects-seaside-chapel-jinting-bay-china-architecture-sq-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/07/dezeen-awards-2024-five-projects-open-architecture-chapel-of-sound-sq-852x852.png",
+      "https://static-2026.dezeen.com/uploads/2025/09/open-architecture-interview-chinese-sustainability-_dezeen_1704_col_5-852x505.jpg"
+     ],
+     "link": "https://www.dezeen.com/2025/09/29/open-architecture-interview",
+     "source": 4,
+     "tags": "all · Architecture · Highlights · Interviews · Chinese architecture · China · Exhibition design · Open Architecture · Sustainability",
+     "title": "\"If a client wants a specific style, it's kind of boring to us\" says Open Architecture"
+    },
+    {
+     "area": "stage",
+     "at": 1759140011000,
+     "id": "net-a001d9b29895f4d590a5a6e8",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/09/fendi-marc-newson_dezeen_2364_col_4-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/09/fendi-marc-newson_dezeen_2364_col_5-852x1065.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/09/fendi-marc-newson_dezeen_2364_col_7-852x1065.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/01/ax-visio-binoculars-swarovski-optix-marc-newson-design_dezeen_2364_col_sq-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/09/fendi-marc-newson_dezeen_2364_col_1-852x479.jpg"
+     ],
+     "link": "https://www.dezeen.com/2025/09/29/marc-newson-fendi-ss26-runway",
+     "source": 3,
+     "tags": "all · Design · Highlights · Fashion · Marc Newson · Fendi · Set and stage design · Catwalks · Milan Fashion Week",
+     "title": "Marc Newson forges landscape of colourful pixels for Fendi"
+    }
+   ],
+   "guide": "观察展品之间的空处。假如两个人逆向经过，在哪里会主动让路？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "在两个展品之间添一道矮墙，画出新的观看顺序。",
+   "title": "展线与观众"
+  },
+  "2025-10-12": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1760036458000,
+     "id": "net-71942a75253f1ba3829d3190",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/10/the-studio-frank-lloyd-wright-apple-set-design_2_dezeen_2364_sq_7-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/10/the-studio-frank-lloyd-wright-apple-set-design_2_dezeen_2364_col_19-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/10/the-studio-frank-lloyd-wright-apple-set-design_2_dezeen_2364_col_6-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/05/the-phoenician-scheme-wes-anderson-set-design_dezeen_2364_col_sq2-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/10/the-studio-frank-lloyd-wright-apple-set-design_2_dezeen_2364_col_20-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/10/the-studio-frank-lloyd-wright-apple-set-design_2_dezeen_2364_col_12-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/10/continental-studios-the-studio-set-design_dezeen_2364_col_0-852x639.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/10/the-studio-frank-lloyd-wright-apple-set-design_2_dezeen_2364_col_28-852x639.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/10/the-studio-frank-lloyd-wright-apple-set-design_2_dezeen_2364_col_25-852x1136.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/sq-severance-production-design-jeremy-hindle_dezeen_2364_col_0-191x191.jpg"
+     ],
+     "link": "https://www.dezeen.com/2025/10/09/the-studio-frank-lloyd-wright",
+     "source": 3,
+     "tags": "all · Architecture · Design · Highlights · Los Angeles · Frank Lloyd Wright · Set and stage design · Hollywood",
+     "title": "How The Studio's production team created a convincing Frank Lloyd Wright building"
+    },
+    {
+     "area": "stage",
+     "at": 1760089508000,
+     "id": "net-c367a83aaa34b613d613ee25",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/09/malak-mattar-sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/09/malak-mattar-portrait_dezeen_2364_col_0-852x639.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/04/architects-declare-sq_dezeen_1704_col_0-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/09/together-for-palestine-malak-mattar_dezeen_2364_col_0-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/02/sq-world-bank-gaza-reconstruction-report_dezeen_2364_col_0-191x191.jpg"
+     ],
+     "link": "https://www.dezeen.com/2025/10/10/together-for-palestine-concert-malak-mattar-interview",
+     "source": 3,
+     "tags": "all · Design · Interviews · Set and stage design · Palestine · Gaza",
+     "title": "\"Your action matters\" says Together for Palestine set designer"
+    }
+   ],
+   "guide": "把照片转为灰阶。最亮的部分在空间尽头，还是在触手可及的桌面？沿着亮暗交界寻找空间的深度。 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "给同一张草图画两种光源位置，比较哪一版显得更宽。",
+   "title": "光怎样改变尺度"
+  },
+  "2025-12-21": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1766073603000,
+     "id": "net-5dc3e17fc88af824ab185b23",
+     "images": [
+      "https://design-milk.com/images/2025/12/Kohler-Pearlized-Harry-Nuriev-0-810x540.jpg",
+      "https://design-milk.com/images/2025/12/Kohler-Pearlized-Harry-Nuriev-14-810x540.jpg",
+      "https://design-milk.com/images/2025/12/Kohler-Pearlized-Harry-Nuriev-21-810x1214.jpg",
+      "https://design-milk.com/images/2025/12/Kohler-Pearlized-Harry-Nuriev-20-810x1214.jpg",
+      "https://design-milk.com/images/2025/12/Kohler-Pearlized-Harry-Nuriev-18-810x1214.jpg",
+      "https://design-milk.com/images/2025/12/Kohler-Pearlized-Harry-Nuriev-17-810x1214.jpg",
+      "https://design-milk.com/images/2025/12/Kohler-Pearlized-Harry-Nuriev-15-810x1214.jpg",
+      "https://design-milk.com/images/2025/12/Kohler-Pearlized-Harry-Nuriev-19-810x540.jpg",
+      "https://design-milk.com/images/2025/12/Kohler-Pearlized-Harry-Nuriev-23-810x540.jpg",
+      "https://design-milk.com/images/2025/12/Kohler-Pearlized-Harry-Nuriev-16-810x1214.jpg"
+     ],
+     "link": "https://design-milk.com/kohler-unveils-new-pearlized-finish-in-harry-nuriev-installation",
+     "source": 6,
+     "tags": "Home Furnishings · Interior Design · Main · bathroom fixture · bathroom sink · bathroom sinks · ceramic art · ceramics · commercial · Crosby Studios · David Franklin · Design Miami",
+     "title": "Kohler Unveils New Pearlized Finish in Harry Nuriev Installation"
+    },
+    {
+     "area": "stage",
+     "at": 1765893655000,
+     "id": "net-08f66755c685eb0570d72e9e",
+     "images": [
+      "https://design-milk.com/images/2025/12/Profilo-Chandelier-Luca-Nichetto-3-810x540.jpg",
+      "https://design-milk.com/images/2025/12/Profilo-Chandelier-Luca-Nichetto-1-810x1184.jpg",
+      "https://design-milk.com/images/2025/12/Profilo-Chandelier-Luca-Nichetto-2-810x1214.jpg",
+      "https://design-milk.com/images/2025/12/Profilo-Chandelier-Luca-Nichetto-4-810x1033.jpg",
+      "https://design-milk.com/images/2025/12/Profilo-Chandelier-Luca-Nichetto-5-810x540.jpg",
+      "https://design-milk.com/images/2025/12/Profilo-Chandelier-Luca-Nichetto-11-810x1215.jpg",
+      "https://design-milk.com/images/2025/12/Profilo-Chandelier-Luca-Nichetto-0-810x540.jpg",
+      "https://design-milk.com/images/2025/12/Profilo-Chandelier-Luca-Nichetto-7-810x1112.jpg",
+      "https://design-milk.com/images/2025/12/Profilo-Chandelier-Luca-Nichetto-6-810x1138.jpg",
+      "https://design-milk.com/images/2025/12/Profilo-Chandelier-Luca-Nichetto-8-810x1214.jpg"
+     ],
+     "link": "https://design-milk.com/luca-nichettos-profilo-chandelier-reimagines-murano-glass-for-today",
+     "source": 6,
+     "tags": "Art · Home Furnishings · Main · art exhibition · Barovier & Toso · Barovier and Toso · Barovier&Toso · chandelier · chandeliers · exhibition · glass · glass chandelier",
+     "title": "Luca Nichetto’s Profilo Chandelier Reimagines Murano Glass for Today"
+    }
+   ],
+   "guide": "观察展品之间的空处。假如两个人逆向经过，在哪里会主动让路？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "在两个展品之间添一道矮墙，画出新的观看顺序。",
+   "title": "展线与观众"
+  },
+  "2025-12-28": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1766588410000,
+     "id": "net-aa684078e704eac0d5db9ac3",
+     "images": [
+      "https://design-milk.com/images/2025/12/Lithic-Bloom-Sten-Studio-810x540.jpg",
+      "https://design-milk.com/images/2025/12/Sten-Studio-Lithic-Bloom-Design-Miami-1-810x540.jpg",
+      "https://design-milk.com/images/2025/12/design-miami-sten-studio-2-810x1024.jpg",
+      "https://design-milk.com/images/2025/12/Sten-Studio-Lithic-Bloom-Design-Miami-2-810x1019.jpg",
+      "https://design-milk.com/images/2025/12/Sten-Studio-Lithic-Bloom-Design-Miami-3-810x1043.jpg",
+      "https://design-milk.com/images/2025/12/Sten-Studio-Lithic-Bloom-Design-Miami-4-810x608.jpg",
+      "https://design-milk.com/images/2025/12/Sten-Studio-Lithic-Bloom-Design-Miami-5-810x1052.jpg",
+      "https://design-milk.com/images/2025/12/Sten-Studio-Lithic-Bloom-Design-Miami-6-810x1016.jpg",
+      "https://design-milk.com/images/2025/12/Sten-Studio-Lithic-Bloom-Design-Miami-7-810x1085.jpg",
+      "https://design-milk.com/images/2025/12/Sten-Studio-Lithic-Bloom-Design-Miami-8-810x551.jpg"
+     ],
+     "link": "https://design-milk.com/flowers-are-forever-in-sten-studios-garden-of-stone-lithic-bloom",
+     "source": 6,
+     "tags": "Art · Home Furnishings · Main · art · calcutta marble · Design Miami · Design Miami 2025 · exhibitions · installation · lamp · lighting · marble",
+     "title": "Flowers Are Forever in Sten Studio’s Garden of Stone, Lithic Bloom"
+    },
+    {
+     "area": "stage",
+     "at": 1766505612000,
+     "id": "net-f0fe8fe29ac1c44c29577b45",
+     "images": [
+      "https://design-milk.com/images/2025/12/spread-much-peace-love-joy-exhibition-7-810x540.jpg",
+      "https://design-milk.com/images/2025/12/spread-much-peace-love-joy-exhibition-18-810x540.jpg",
+      "https://design-milk.com/images/2025/12/spread-much-peace-love-joy-exhibition-12-810x1215.jpg",
+      "https://design-milk.com/images/2025/12/spread-much-peace-love-joy-exhibition-6-810x540.jpg",
+      "https://design-milk.com/images/2025/12/spread-much-peace-love-joy-exhibition-19-810x1215.jpg",
+      "https://design-milk.com/images/2025/12/spread-much-peace-love-joy-exhibition-13-810x1215.jpg",
+      "https://design-milk.com/images/2025/12/spread-much-peace-love-joy-exhibition-11-810x540.jpg",
+      "https://design-milk.com/images/2025/12/spread-much-peace-love-joy-exhibition-10-810x540.jpg",
+      "https://design-milk.com/images/2025/12/spread-much-peace-love-joy-exhibition-9-810x540.jpg",
+      "https://design-milk.com/images/2025/12/spread-much-peace-love-joy-exhibition-8-810x540.jpg"
+     ],
+     "link": "https://design-milk.com/spreads-latest-installation-brings-peace-love-joy-to-beirut",
+     "source": 6,
+     "tags": "Art · Main · art · exhibition · installation · public installation · SPREAD · We Design Beirut",
+     "title": "SPREAD’s Latest Installation Brings Peace, Love + Joy to Beirut"
+    }
+   ],
+   "guide": "观察展品之间的空处。假如两个人逆向经过，在哪里会主动让路？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "在两个展品之间添一道矮墙，画出新的观看顺序。",
+   "title": "展线与观众"
+  },
+  "2026-01-11": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1767708019000,
+     "id": "net-f0f7e2d4fe74ed719a9a72d6",
+     "images": [
+      "https://design-milk.com/images/2025/12/Keep-It-Curious-Tuleste-Factory-Design-Miami-2025-0-810x417.jpg",
+      "https://design-milk.com/images/2025/12/Keep-It-Curious-Tuleste-Factory-Design-Miami-2025-1-810x456.jpg",
+      "https://design-milk.com/images/2025/12/Keep-It-Curious-Tuleste-Factory-Design-Miami-2025-4-810x1013.jpg",
+      "https://design-milk.com/images/2025/12/Keep-It-Curious-Tuleste-Factory-Design-Miami-2025-2-810x1215.jpg",
+      "https://design-milk.com/images/2025/12/Keep-It-Curious-Tuleste-Factory-Design-Miami-2025-5-810x1013.jpg",
+      "https://design-milk.com/images/2025/12/Keep-It-Curious-Tuleste-Factory-Design-Miami-2025-6-810x1013.jpg",
+      "https://design-milk.com/images/2025/12/Keep-It-Curious-Tuleste-Factory-Design-Miami-2025-7-810x1013.jpg",
+      "https://design-milk.com/images/2025/12/Keep-It-Curious-Tuleste-Factory-Design-Miami-2025-8-810x1007.jpg",
+      "https://design-milk.com/images/2025/12/Keep-It-Curious-Tuleste-Factory-Design-Miami-2025-3-810x426.jpg"
+     ],
+     "link": "https://design-milk.com/tuleste-factory-returns-to-design-miami-in-keep-it-curious",
+     "source": 6,
+     "tags": "Art · Home Furnishings · Main · art · bench · Bert Furnari · Brandi Howe · Celeste Greenberg · collectible design · collectibles · Courtney Kinnare · Design Miami",
+     "title": "Tuleste Factory Returns To Design Miami in ‘Keep It Curious’"
+    },
+    {
+     "area": "stage",
+     "at": 1767628824000,
+     "id": "net-8fd8d117f9d5163c2ae79577",
+     "images": [
+      "https://design-milk.com/images/2025/12/The-Lost-Cloth-Object-Stephen-Burks-Man-Made-0-810x608.jpg",
+      "https://design-milk.com/images/2025/12/The-Lost-Cloth-Object-Stephen-Burks-Man-Made-4-810x1080.jpg",
+      "https://design-milk.com/images/2025/12/The-Lost-Cloth-Object-Stephen-Burks-Man-Made-7-810x1080.jpg",
+      "https://design-milk.com/images/2025/12/The-Lost-Cloth-Object-Stephen-Burks-Man-Made-1-810x1080.jpg",
+      "https://design-milk.com/images/2025/12/The-Lost-Cloth-Object-Stephen-Burks-Man-Made-2-810x1080.jpg",
+      "https://design-milk.com/images/2025/12/The-Lost-Cloth-Object-Stephen-Burks-Man-Made-3-810x1080.jpg",
+      "https://design-milk.com/images/2025/12/The-Lost-Cloth-Object-Stephen-Burks-Man-Made-5-810x1080.jpg",
+      "https://design-milk.com/images/2025/12/The-Lost-Cloth-Object-Stephen-Burks-Man-Made-6-810x1080.jpg",
+      "https://design-milk.com/images/2025/12/The-Lost-Cloth-Object-Stephen-Burks-Man-Made-8-810x1080.jpg"
+     ],
+     "link": "https://design-milk.com/the-lost-cloth-project-ancestral-patterns-recast-in-wood",
+     "source": 6,
+     "tags": "Art · Home Furnishings · Main · ALPI · Design Miami · Design Miami 2025 · exhibitions · installation · Malika Leiper · ottoman · Pietro Alpi · room divider",
+     "title": "The Lost Cloth Project: Ancestral Patterns Recast in Wood"
+    }
+   ],
+   "guide": "在两件作品里各找一处材料接缝。留缝、压边和转角会让你对材料的厚度产生什么判断？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "取两张不同质感的纸，分别试一次搭接与平接。",
+   "title": "材料的相遇"
+  },
+  "2026-01-25": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1768991401000,
+     "id": "net-c36dfbf2491a1bde3abb32f3",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/01/testaments-of-ann-lee-sam-bader-production-design_dezeen_2364_sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/testaments-of-ann-lee-sam-bader-production-design_dezeen_2364_col_15-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/testaments-of-ann-lee-sam-bader-production-design_dezeen_2364_col_10-852x352.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/testaments-of-ann-lee-sam-bader-production-design_dezeen_2364_col_0-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/testaments-of-ann-lee-sam-bader-production-design_dezeen_2364_col_5-852x352.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/testaments-of-ann-lee-sam-bader-production-design_dezeen_2364_col_2-852x639.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/testaments-of-ann-lee-sam-bader-production-design_dezeen_2364_col_16-852x352.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/testaments-of-ann-lee-sam-bader-production-design_dezeen_2364_col_4-852x352.jpg",
+      "https://static-2026.dezeen.com/uploads/2017/02/outside-shot-the-shakers-design-interview-furniture_dezeen_2364_sq-1-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/testaments-of-ann-lee-sam-bader-production-design_dezeen_2364_col_8-852x356.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/01/21/the-testament-of-ann-lee-production-design",
+     "source": 3,
+     "tags": "all · Design · Interiors · Set and stage design · Film · Shaker-influenced design",
+     "title": "The Testament of Ann Lee painstakingly re-creates Shaker craft"
+    },
+    {
+     "area": "stage",
+     "at": 1769078277000,
+     "id": "net-e85fe5e53c46d45ba3eddaf6",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/01/louis-vuitton-menswear-autumn-winter-2026-runway-show-pharrell-not-a-hotel-prefabricated-house-set-design-sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/louis-vuitton-menswear-autumn-winter-2026-runway-show-pharrell-not-a-hotel-prefabricated-house-set-design_dezeen_2364_col_4-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/louis-vuitton-menswear-autumn-winter-2026-runway-show-pharrell-not-a-hotel-prefabricated-house-set-design_dezeen_2364_col_9-852x1278.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/louis-vuitton-menswear-autumn-winter-2026-runway-show-pharrell-not-a-hotel-prefabricated-house-set-design_dezeen_2364_col_0-852x741.jpg",
+      "https://static-2026.dezeen.com/uploads/2022/06/louis-vuitton-spring-summer-2023-menswear-fashion-sq_dezeen_2364_col_1-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/louis-vuitton-menswear-autumn-winter-2026-runway-show-pharrell-not-a-hotel-prefabricated-house-set-design_dezeen_2364_col_2-852x568.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/01/22/pharrel-williams-prefabricated-home-set-louis-vuitton-menswear-show",
+     "source": 3,
+     "tags": "all · Design · Installations · France · Paris · Louis Vuitton · Wood · Glass · Houses · Set and stage design · Prefabricated buildings · Grass",
+     "title": "Pharrell Williams designs prefabricated home as centrepiece for Louis Vuitton menswear show"
+    }
+   ],
+   "guide": "先找出镜头外的空间线索。门洞、被切掉的墙面和暗场，分别暗示了怎样的环境？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "把场景拆成三层纸景，前景左右移动两次，各拍一张照片。",
+   "title": "台前与幕后"
+  },
+  "2026-02-01": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1769421630000,
+     "id": "net-e3ce31005232e80a35292036",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/01/sq-heated-rivalry-set-design-interview_dezeen_2364_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/heated-rivalry-set-design-interview-d_dezeen_2364_col_0-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/b-heated-rivalry-set-design-interview_dezeen_2364_col_0-852x545.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/heated-rivalry-set-design-interview_dezeen_2364_col_9-852x570.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/heated-rivalry-set-design-interview_dezeen_2364_col_8-852x705.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/c-heated-rivalry-set-design-interview_dezeen_2364_col_0-852x1285.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/heated-rivalry-set-design-interview_dezeen_2364_col_4-852x565.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/testaments-of-ann-lee-sam-bader-production-design_dezeen_2364_sq-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/heated-rivalry-set-design-b_dezeen_2364_col_8-852x362.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/heated-rivalry-set-design-b_dezeen_2364_col_6-852x363.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/01/26/heated-rivalry-cottage-set-design",
+     "source": 3,
+     "tags": "all · Architecture · Interiors · Design · Features · Canada · Set and stage design · Cottages · LGBTQ+",
+     "title": "How Heated Rivalry's cottage rejects the \"sameness\" of contemporary architecture"
+    },
+    {
+     "area": "stage",
+     "at": 1769767219000,
+     "id": "net-1dcd48c3b47488b85276cce9",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/01/chanel-spring-summer-2026-haute-couture-mushrooms-sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/chanel-spring-summer-2026-haute-couture-mushroom-set-design_dezeen_2364_col_0-852x1136.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/chanel-spring-summer-2026-haute-couture-runway-fashion-show-set-design_dezeen_2364_col_171-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/chanel-spring-summer-2026-haute-couture-mushroom-set-design_dezeen_2364_col_1-852x1136.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/06/dior-men-spring-summer-2024-villa-eugenie-paris-fashion-week-hero-sq_dezeen_2364_col_sq-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/chanel-spring-summer-2026-haute-couture-runway-fashion-show-set-design_dezeen_2364_col_96-852x682.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/01/30/swollen-mushrooms-grand-palais-chanel-couture-show-2026",
+     "source": 3,
+     "tags": "all · Design · Installations · Highlights · France · Paris · Fashion · Trees · Set and stage design · Sculptures · Catwalks · Chanel",
+     "title": "Towering mushrooms transform Grand Palais for Chanel couture show"
+    },
+    {
+     "area": "stage",
+     "at": 1769802161000,
+     "id": "net-d8fd644ededf2f6360559232",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/01/grammy-awards-2026_yellow-studio_dezeen_sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/grammy-awards-2026_yellow-studio_dezeen_2364_col_3-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/grammy-awards-2026_yellow-studio_dezeen_2364_col_2-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/04/david-rockwell-oscars-2021-set-design-usa-sq-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/grammy-awards-2026_yellow-studio_dezeen_2364_col_1-852x568.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/01/30/grammys-2026-ceremony-set-design-yellow-studio",
+     "source": 3,
+     "tags": "all · Interiors · Music · Los Angeles · California · USA · Set and stage design",
+     "title": "Grammys 2026 stage by Yellow Studio features \"modern sculptural\" gramophone"
+    }
+   ],
+   "guide": "先找出镜头外的空间线索。门洞、被切掉的墙面和暗场，分别暗示了怎样的环境？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "把场景拆成三层纸景，前景左右移动两次，各拍一张照片。",
+   "title": "台前与幕后"
+  },
+  "2026-02-15": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1770676662000,
+     "id": "net-eac56a682e182baba4ac4b70",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/02/bad-bunny_super-bowl_getty_dezeen_sq2-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/02/bad-bunny_super-bowl-lx_dezeen_2364_col_7-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/02/bad-bunny_super-bowl-lx_dezeen_2364_col_6-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/02/bad-bunny_super-bowl_getty_dezeen_2364_col_0-852x576.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/02/bad-bunny_super-bowl-lx_dezeen_2364_col_8-852x574.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/02/levis-stadium-hntb-super-bowl-60-_dezeen_2364_sq-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/02/bad-bunny_super-bowl-lx_dezeen_2364_col_4-852x579.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/02/bad-bunny_super-bowl-lx_dezeen_2364_col_5-852x568.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/02/09/bad-bunny-super-bowl-lx-set-design-harriet-cuddeford-yellow-studio",
+     "source": 3,
+     "tags": "all · Design · Music · California · USA · Set and stage design · Performance venues · American football · Super Bowl",
+     "title": "Bad Bunny's Super Bowl stage illustrates \"surreal journey\" through Puerto Rico"
+    },
+    {
+     "area": "stage",
+     "at": 1770922835000,
+     "id": "net-b359bd7bb313379abde6b2e0",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/02/bad-bunny_super-bowl-lx_dezeen_2364_sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/02/brutalist-southbank-centre-heritage-listed-hero_dezeen_2364_col_0-1-852x479.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/02/12/bad-bunny-super-bowl-lx-set-harriet-cuddeford-dezeen-agenda",
+     "source": 3,
+     "tags": "all · Architecture · Music · Set and stage design · American football · Super Bowl · Dezeen Agenda",
+     "title": "Dezeen Agenda features Bad Bunny's Super Bowl set design"
+    }
+   ],
+   "guide": "先找出镜头外的空间线索。门洞、被切掉的墙面和暗场，分别暗示了怎样的环境？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "把场景拆成三层纸景，前景左右移动两次，各拍一张照片。",
+   "title": "台前与幕后"
+  },
+  "2026-06-14": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1781182839000,
+     "id": "net-33cc1ae7fd0c84d1d0f3da3d",
+     "images": [
+      "https://design-milk.com/images/2026/06/MAXXI-SOFA-01-810x585.jpeg",
+      "https://design-milk.com/images/2026/06/MAXXI_ENTRATE_TAKK_Con-vivere_Giardino_LettinoBenessere-800x600.jpeg",
+      "https://design-milk.com/images/2026/06/MAXXI-INFOPOINT-06-800x1067.jpeg",
+      "https://design-milk.com/images/2026/06/MAXXI_ENTRATE_TAKK_Con-vivere_DivanoCollettivo-800x1200.jpeg",
+      "https://design-milk.com/images/2026/06/MAXXI-SOFA-04-800x1009.jpeg",
+      "https://design-milk.com/images/2026/06/MAXXI_ENTRATE_TAKK_Con-vivere_DivanoCollettivo-2-800x1067.jpeg",
+      "https://design-milk.com/images/2026/06/MAXXI-TORRE-01-800x986.jpeg",
+      "https://design-milk.com/images/2026/06/MAXXI-TORRE-04-800x1132.jpeg",
+      "https://design-milk.com/images/2026/06/MAXXI_ENTRATE_TAKK_Con-vivere_Tavolo-di-lavoro-800x1200.jpeg",
+      "https://design-milk.com/images/2026/06/MAXXI-TAKK-AROMATERAPIA-04-800x1053.jpg"
+     ],
+     "link": "https://design-milk.com/takk-welcomes-visitors-to-maxxi-with-a-wild-and-wonderful-installation",
+     "source": 6,
+     "tags": "Art · Main · art installation · climate change · food · installation · MAXXI · TAKK",
+     "title": "TAKK Welcomes Visitors to MAXXI with a Wild and Wonderful Installation"
+    },
+    {
+     "area": "stage",
+     "at": 1780909245000,
+     "id": "net-d49ee13323a26276983e8181",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/06/massive-attack-palantir-primavera-sq_dezeen_2364_col_1-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/06/massive-attack-palantir-primavera_dezeen_2364_col_0-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/06/massive-attack-palantir-primavera-sq_dezeen_2364_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/06/massive-attack-palantir-primavera_dezeen_2364_col_10-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/06/massive-attack-palantir-primavera_dezeen_2364_col_11-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2018/05/spirit-of-the-city-united-visual-artists-ado-mini-installation-brooklyn-new-york-design-week-2018_dezeen_sq-a-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/06/massive-attack-palantir-primavera_dezeen_2364_col_4-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/06/massive-attack-palantir-primavera_dezeen_2364_col_5-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/06/massive-attack-palantir-primavera_dezeen_2364_col_3-852x479.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/06/massive-attack-palantir-primavera_dezeen_2364_col_8-852x479.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/06/08/massive-attack-united-visual-artists",
+     "source": 3,
+     "tags": "all · Design · Graphic design · Set and stage design · Technology and Design · United Visual Artists · Music festivals · Artificial intelligence (AI) · Data visualisations",
+     "title": "Massive Attack stage graphic creates \"illusion of data being harvested\" from audience"
+    }
+   ],
+   "guide": "观察展品之间的空处。假如两个人逆向经过，在哪里会主动让路？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "在两个展品之间添一道矮墙，画出新的观看顺序。",
+   "title": "展线与观众"
+  },
+  "2026-06-21": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "stage",
+     "at": 1781794834000,
+     "id": "net-179770a3bca1be7af4166f42",
+     "images": [
+      "https://design-milk.com/images/2026/06/Aalto-90-Pavilion-Iittala-Hydro-13-810x456.jpg",
+      "https://design-milk.com/images/2026/06/Aalto-90-Pavilion-Iittala-Hydro-14.jpg",
+      "https://design-milk.com/images/2026/06/Aalto-90-Pavilion-Iittala-Hydro-4.jpg",
+      "https://design-milk.com/images/2026/06/Aalto-90-Pavilion-Iittala-Hydro-7.jpg",
+      "https://design-milk.com/images/2026/06/Aalto-90-Pavilion-Iittala-Hydro-8.jpg",
+      "https://design-milk.com/images/2026/06/Aalto-90-Pavilion-Iittala-Hydro-3.jpg",
+      "https://design-milk.com/images/2026/06/Aalto-90-Pavilion-Iittala-Hydro-1.jpg",
+      "https://design-milk.com/images/2026/06/Aalto-90-Pavilion-Iittala-Hydro-5.jpg",
+      "https://design-milk.com/images/2026/06/Aalto-90-Pavilion-Iittala-Hydro-16.jpg"
+     ],
+     "link": "https://design-milk.com/at-3daysofdesign-the-iconic-aalto-vase-inspired-a-monumental-pavilion",
+     "source": 6,
+     "tags": "Art · Events · Main · 3daysofdesign · Aalvar Aalto · Copenhagen · Hydro · Iittala · installation",
+     "title": "At 3daysofdesign, The Iconic Aalto Vase Inspired Iittala’s Monumental Pavilion"
+    },
+    {
+     "area": "stage",
+     "at": 1781600408000,
+     "id": "net-c1a687572aa05f90c3fe10cc",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/06/backrooms-movie-a24-sq_dezeen_1704_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/05/backrooms-danny-vermette-interview-behind-the-scenes-design_dezeen_1704_sq-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/06/dezeen-weekly-podcast-5-june-2026-sq_dezeen_1704_col_0-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/10/dead-mall-walking-wonderland-of-the-americas-san-antonio-texas-sq-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/03/the-brutalist-film-sq_dezeen_1704_col_0-191x191.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/06/16/backrooms-movie-edwin-heathcote-opinion",
+     "source": 3,
+     "tags": "all · Architecture · Interiors · Opinion · Set and stage design · Edwin Heathcote · Film",
+     "title": "\"As so often seems to happen, Koolhaas got there first\""
+    }
+   ],
+   "guide": "观察展品之间的空处。假如两个人逆向经过，在哪里会主动让路？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "在两个展品之间添一道矮墙，画出新的观看顺序。",
+   "title": "展线与观众"
+  },
+  "2026-10-18": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "arch",
+     "at": 1792183344000,
+     "id": "net-4ad9e5892bb75ad30b4f4d9e",
+     "images": [
+      "https://design-milk.com/images/2026/10/HOSHINOYA-Nara-Prison_Property-Overview.jpg",
+      "https://design-milk.com/images/2026/10/HOSHINOYA-Nara-Prison_Main-Gate-2-800x534.jpg",
+      "https://design-milk.com/images/2026/10/HOSHINOYA-Nara-Prison_Main-Lounge-1-800x534.jpg",
+      "https://design-milk.com/images/2026/10/HOSHINOYA-Nara-Prison_Birdeye-view-800x533.jpg",
+      "https://design-milk.com/images/2026/10/hoshinoya_nara_prison_main-lounge-800x534.jpg",
+      "https://design-milk.com/images/2026/10/hoshinoya_nara_prison_former-central-guard-station-800x534.jpg",
+      "https://design-milk.com/images/2026/10/hoshinoya_nara_prison_guestroom_living-room-800x534.jpg",
+      "https://design-milk.com/images/2026/10/hoshinoya_nara_prison_dining-lounge-800x534.jpg",
+      "https://design-milk.com/images/2026/10/HOSHINOYA-Nara-Prison_Living-Room-2-800x534.jpg",
+      "https://design-milk.com/images/2026/10/hoshinoya_nara_prison_courtyard-800x534.jpg"
+     ],
+     "link": "https://design-milk.com/hoshinoya-nara-prison-hotel",
+     "source": 1,
+     "tags": "Architecture · Main · Travel · historic preservation · hospitality design · hotel design · japan",
+     "title": "A 1908 Japanese Prison Finds New Life as a Luxury Hotel"
+    },
+    {
+     "area": "stage",
+     "at": 1791976800000,
+     "id": "net-7503848756d6c50891695dc8",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/10/casa-ortega-creative-immersions-france-mexico-design-week-mexico-2026_dezeen_2364_sq-1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/casa-ortega-creative-immersions-france-mexico-design-week-mexico-2026_dezeen_2364_col_19-683x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/casa-ortega-luis-barragan-mexico-city_dezeen_2364_col_0-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/casa-ortega-luis-barragan-mexico-city_dezeen_2364_col_2-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/casa-ortega-luis-barragan-mexico-city_dezeen_2364_col_1-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/casa-ortega-luis-barragan-mexico-city_dezeen_2364_col_3-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/casa-ortega-creative-immersions-france-mexico-design-week-mexico-2026_dezeen_2364_col_19-1025x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/casa-ortega-creative-immersions-france-mexico-design-week-mexico-2026_dezeen_2364_col_20-1025x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/casa-ortega-creative-immersions-france-mexico-design-week-mexico-2026_dezeen_2364_col_18-1025x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/casa-ortega-creative-immersions-france-mexico-design-week-mexico-2026_dezeen_2364_col_17-1025x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/10/14/design-week-mexico-2026-creative-immersions-casa-ortega",
+     "source": 4,
+     "tags": "Design · Highlights · Furniture · Mexico City · Exhibition design · Exhibitions · Installations · Luis Barragán · Design Week Mexico · Recycled plastic",
+     "title": "Recycled-plastic plinths hold furniture at \"secret\" Barragán house in Mexico City"
+    },
+    {
+     "area": "arch",
+     "at": 1792106431000,
+     "id": "net-ac583397cef7188cc4968507",
+     "images": [
+      "https://design-milk.com/images/2026/10/262-fifth-avenue-norm-architects-9.jpg",
+      "https://design-milk.com/images/2026/10/262-fifth-avenue-norm-architects-6-800x529.jpg",
+      "https://design-milk.com/images/2026/10/262-fifth-avenue-norm-architects-4-800x1014.jpg",
+      "https://design-milk.com/images/2026/10/262-fifth-avenue-norm-architects-13-800x1031.jpg",
+      "https://design-milk.com/images/2026/10/262-fifth-avenue-norm-architects-10-800x556.jpg",
+      "https://design-milk.com/images/2026/10/262-fifth-avenue-norm-architects-11-800x956.jpg",
+      "https://design-milk.com/images/2026/10/262-fifth-avenue-norm-architects-8-800x1005.jpg",
+      "https://design-milk.com/images/2026/10/262-fifth-avenue-norm-architects-5-800x1049.jpg"
+     ],
+     "link": "https://design-milk.com/262-fifth-avenue-meganom-norm-architects",
+     "source": 1,
+     "tags": "Architecture · Interior Design · Main · 262 Fifth Avenue · aluminum facade · architecture · Ceadesign · condominium · exo-core · Fifth Avenue · Five Points Development Group · Flos",
+     "title": "262 Fifth Avenue Pairs Sculptural Architecture With Serene Interiors"
+    }
+   ],
+   "guide": "在两件作品里各找一处材料接缝。留缝、压边和转角会让你对材料的厚度产生什么判断？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "取两张不同质感的纸，分别试一次搭接与平接。",
+   "title": "材料的相遇"
+  },
+  "2026-11-01": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "room",
+     "at": 1793469600000,
+     "id": "net-4f6621f643c284682f5b14a4",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_sq1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_17-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_10-1025x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_2-1025x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_11-1025x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_4-1024x684.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_5-1025x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_6-1024x684.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_13-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/libreria-valladolid_em-estudio_dezeen_2364_col_14-683x1024.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/10/31/libreria-valladolid-mexico-city-bar-em-estudio",
+     "source": 2,
+     "tags": "Interiors · Exclusives · Mexico City · Mexico · Bars · Speakeasies",
+     "title": "Em-Estudio lines Mexico City bar with walls of books"
+    },
+    {
+     "area": "arch",
+     "at": 1793381723000,
+     "id": "net-c4c2329943b609876c3298c1",
+     "images": [
+      "https://design-milk.com/images/2026/10/WEB-SHED-Alki-30-e1793373128427-1500x1000.jpeg",
+      "https://design-milk.com/images/2026/10/WEB-SHED-Alki-29-800x577.jpeg",
+      "https://design-milk.com/images/2026/10/WEB-SHED-Alki-02-800x576.jpeg",
+      "https://design-milk.com/images/2026/10/WEB-SHED-Alki-16-800x511.jpeg",
+      "https://design-milk.com/images/2026/10/WEB-SHED-Alki-21-800x525.jpeg",
+      "https://design-milk.com/images/2026/10/WEB-SHED-Alki-24-800x534.jpeg",
+      "https://design-milk.com/images/2026/10/WEB-SHED-Alki-15-800x534.jpeg",
+      "https://design-milk.com/images/2026/10/WEB-SHED-Alki-11-800x1139.jpeg",
+      "https://design-milk.com/images/2026/10/WEB-SHED-Alki-03-800x1106.jpeg",
+      "https://design-milk.com/images/2026/10/WEB-SHED-Alki-28-800x1188.jpeg"
+     ],
+     "link": "https://design-milk.com/alki-lookout-seattle-beach-house",
+     "source": 1,
+     "tags": "Architecture · Interior Design · Main · home furnishings",
+     "title": "A 1910 Seattle Beach House Gets a Colorful Makeover"
+    },
+    {
+     "area": "room",
+     "at": 1793377800000,
+     "id": "net-abd733df4509ab9476f3ceea",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/10/zebulon-perron-bistrot-a-franky_dezeen_2364_sq-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/zebulon-perron-bistrot-a-franky_dezeen_2364_col_3-772x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/zebulon-perron-bistrot-a-franky_dezeen_2364_col_0-1088x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/zebulon-perron-bistrot-a-franky_dezeen_2364_col_1-825x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/zebulon-perron-bistrot-a-franky_dezeen_2364_col_2-1024x684.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/zebulon-perron-bistrot-a-franky_dezeen_2364_col_3-1159x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/zebulon-perron-bistrot-a-franky_dezeen_2364_col_4-1079x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/zebulon-perron-bistrot-a-franky_dezeen_2364_col_5-1024x674.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/zebulon-perron-bistrot-a-franky_dezeen_2364_col_6-1146x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/zebulon-perron-bistrot-a-franky_dezeen_2364_col_7-829x1024.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/10/30/atelier-zebulon-perron-bistrot-franky-montreal",
+     "source": 2,
+     "tags": "all · Interiors · Exclusives · Restaurants · Canada · Montreal · Atelier Zébulon Perron",
+     "title": "Atelier Zébulon Perron draws on metabolist influence for Montreal bistro"
+    },
+    {
+     "area": "room",
+     "at": 1793350800000,
+     "id": "net-26ca604e2627ff151032104a",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/10/echo-listening-bar-rotterdam_dezeen_2364_sq_0c-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/echo-listening-bar-rotterdam_dezeen_2364_col_8-683x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/echo-listening-bar-rotterdam_dezeen_2364_col_3-683x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/echo-listening-bar-rotterdam_dezeen_2364_col_5-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/06/sabine-marcelis-self-designed-home-interior-sq4-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/echo-listening-bar-rotterdam_dezeen_2364_col_2-683x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/echo-listening-bar-rotterdam_dezeen_2364_col_9-683x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/echo-listening-bar-rotterdam_dezeen_2364_col_6-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/echo-listening-bar-rotterdam_dezeen_2364_col_7-300x200.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/10/30/echo-rotterdam-listening-bar",
+     "source": 2,
+     "tags": "all · Interiors · Netherlands · Rotterdam · Bars · Sabine Marcelis · Listening bars",
+     "title": "Rotterdam's Echo is a Tokyo-inspired listening bar inside the brutalist Groot Handelsgebouw"
+    },
+    {
+     "area": "room",
+     "at": 1793253600000,
+     "id": "net-cdaac090bc66a9cc5e57c8da",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/10/simone-book-services-armin-tehrani_dezeen_2364_sq_0-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/simone-book-services-armin-tehrani_dezeen_2364_col_5-768x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/simone-book-services-armin-tehrani_dezeen_2364_col_0-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/simone-book-services-armin-tehrani_dezeen_2364_col_5-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/simone-book-services-armin-tehrani_dezeen_2364_col_6-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/simone-book-services-armin-tehrani_dezeen_2364_col_8-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/simone-book-services-armin-tehrani_dezeen_2364_col_4-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/simone-book-services-armin-tehrani_dezeen_2364_col_3-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/simone-book-services-hampus-berndtson_dezeen_2364_col_1-1117x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/simone-book-services-hampus-berndtson_dezeen_2364_col_4-1117x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/10/29/simone-book-services-copenhagen",
+     "source": 2,
+     "tags": "all · Interiors · Copenhagen · Denmark · Bookshops · Daniel Schofield",
+     "title": "Simone is a Copenhagen bookstore that doubles as a gallery, event space or listening room"
+    },
+    {
+     "area": "arch",
+     "at": 1793196027000,
+     "id": "net-7611485fd0daad0403cd2337",
+     "images": [
+      "https://design-milk.com/images/2026/10/13.-CLB-Boomerang-0101-e1793125420381-1500x1125.jpg",
+      "https://design-milk.com/images/2026/10/CLB-Boomerang-1941-800x1068.jpg",
+      "https://design-milk.com/images/2026/10/18.-CLB-Boomerang-0283-800x600.jpg",
+      "https://design-milk.com/images/2026/10/9.-CLB-Boomerang-0331-800x600.jpg",
+      "https://design-milk.com/images/2026/10/17.-CLB-Boomerang-1119-800x600.jpg",
+      "https://design-milk.com/images/2026/10/3.-CLB-Boomerang-0827-800x1067.jpg",
+      "https://design-milk.com/images/2026/10/5.-CLB-Boomerang-1706-800x1067.jpg",
+      "https://design-milk.com/images/2026/10/7.-CLB-Boomerang-2793-800x1067.jpg",
+      "https://design-milk.com/images/2026/10/12.-CLB-Boomerang-3044-800x1067.jpg",
+      "https://design-milk.com/images/2026/10/16.-CLB-Boomerang-1352-800x1067.jpg"
+     ],
+     "link": "https://design-milk.com/wyoming-mountain-home-embraces-landscape",
+     "source": 1,
+     "tags": "Architecture · Interior Design · Main · house · residential",
+     "title": "A Boomerang-Shaped Home Cantilevers Over the Wyoming Landscape"
+    },
+    {
+     "area": "room",
+     "at": 1793126480000,
+     "id": "net-329e37bda4f9ea9b2ed87339",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/10/manual-photo-lab-manhatttan-protean-practice_dezeen_2364_sq-1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/manual-photo-lab-manhatttan-protean-practice_dezeen_2364_col_1-300x240.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/manual-photo-lab-manhatttan-protean-practice_dezeen_2364_col_1-1024x819.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/manual-photo-lab-manhatttan-protean-practice_dezeen_2364_col_12-1024x819.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/manual-photo-lab-manhatttan-protean-practice_dezeen_2364_col_4-1024x819.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/manual-photo-lab-manhatttan-protean-practice_dezeen_2364_col_11-1024x726.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/manual-photo-lab-manhatttan-protean-practice_dezeen_2364_col_13-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/manual-photo-lab-manhatttan-protean-practice_dezeen_2364_col_8-1137x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/manual-photo-lab-manhatttan-protean-practice_dezeen_2364_col_9-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/manual-photo-lab-manhatttan-protean-practice_dezeen_2364_col_7-1152x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/10/27/protean-practice-manual-photo-lab-chinatown",
+     "source": 2,
+     "tags": "Projects · Interiors · Photography · photography studios · New York City · Pink",
+     "title": "Manual's camera shop in New York is imbued with \"philosophy of skate shop\""
+    },
+    {
+     "area": "arch",
+     "at": 1793298618000,
+     "id": "net-9c7a6abaf0c5e733e2f26d9a",
+     "images": [
+      "https://design-milk.com/images/2026/10/36-16-Cliffside-Bidgood.jpg",
+      "https://design-milk.com/images/2026/09/32-Cliffside-Bidgood-BoForm-800x534.jpeg",
+      "https://design-milk.com/images/2026/09/1.-25-Cliffside-Bidgood-BoForm-800x533.jpeg",
+      "https://design-milk.com/images/2026/09/4.-36-Cliffside-Bidgood-BoForm-800x533.jpeg",
+      "https://design-milk.com/images/2026/09/58-Cliffside-Bidgood-BoForm-800x534.jpeg",
+      "https://design-milk.com/images/2026/09/14.-22-Cliffside-Bidgood-BoForm-800x1199.jpeg",
+      "https://design-milk.com/images/2026/09/8.-43-Cliffside-Bidgood-BoForm-800x534.jpeg",
+      "https://design-milk.com/images/2026/09/13.-04-Cliffside-Bidgood-BoForm-800x533.jpeg"
+     ],
+     "link": "https://design-milk.com/west-coast-modern-architecture",
+     "source": 1,
+     "tags": "Architecture · Interior Design · Main · home furnishings · residential",
+     "title": "A Modernist Home in British Columbia Embraces Its Coastal Setting"
+    },
+    {
+     "area": "arch",
+     "at": 1793121318000,
+     "id": "net-32d692af50800b49a9a2f9cd",
+     "images": [
+      "https://design-milk.com/images/2026/10/victory-lap-residence-the-up-studio-3.jpg",
+      "https://design-milk.com/images/2026/10/victory-lap-residence-the-up-studio-14.jpg",
+      "https://design-milk.com/images/2026/10/victory-lap-residence-the-up-studio-15.jpg",
+      "https://design-milk.com/images/2026/10/victory-lap-residence-the-up-studio-5.jpg",
+      "https://design-milk.com/images/2026/10/victory-lap-residence-the-up-studio-4.jpg",
+      "https://design-milk.com/images/2026/10/victory-lap-residence-the-up-studio-19.jpg"
+     ],
+     "link": "https://design-milk.com/the-up-studio-hamptons-home",
+     "source": 1,
+     "tags": "Architecture · Interior Design · Main · aging in place · Brava siding · dining rooms · Eddie Lee Inc. · home gym · homes · hot tub · houses · indoor/outdoor living",
+     "title": "The Up Studio Designs a Hamptons Home for Living Well and Aging in Place"
+    }
+   ],
+   "guide": "在两件作品里各找一处材料接缝。留缝、压边和转角会让你对材料的厚度产生什么判断？ 看建筑项目时，退到街对面，比较远近两个尺度下的入口。",
+   "task": "取两张不同质感的纸，分别试一次搭接与平接。",
+   "title": "材料的相遇"
+  },
+  "2026-11-08": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "room",
+     "at": 1794117600000,
+     "id": "net-37d1f2edb9c0e742b913dc41",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/matteo-thun-torre-velasca-interiors_dezeen_2364_col_sq-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/matteo-thun-torre-velasca-interiors_dezeen_2364_col_9-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/matteo-thun-torre-velasca-interiors_dezeen_2364_col_1-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/matteo-thun-torre-velasca-interiors_dezeen_2364_col_2-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/matteo-thun-torre-velasca-interiors_dezeen_2364_col_3-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/matteo-thun-torre-velasca-interiors_dezeen_2364_col_13-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/matteo-thun-torre-velasca-interiors_dezeen_2364_col_4-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/matteo-thun-torre-velasca-interiors_dezeen_2364_col_5-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/matteo-thun-torre-velasca-interiors_dezeen_2364_col_6-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/matteo-thun-torre-velasca-interiors_dezeen_2364_col_7-1152x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/08/matteo-thun-torre-velasca-interiors",
+     "source": 2,
+     "tags": "all · Interiors · Italy · Milan · Matteo Thun · Mid-century renovations · Refurbishments · Mid-century modern",
+     "title": "Matteo Thun designs Torre Velasca interiors using \"building itself as the starting point\""
+    },
+    {
+     "area": "room",
+     "at": 1794074400000,
+     "id": "net-a0095d922104a95211fe14c8",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/soft-division_sabo_dezeen_sq1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/soft-division_sabo_dezeen_2364_col_12-300x214.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/sabo-work-division-plan-1024x576.png",
+      "https://static-2026.dezeen.com/uploads/2026/11/sabo-work-division-sections-1024x576.png",
+      "https://static-2026.dezeen.com/uploads/2026/11/soft-division_sabo_dezeen_2364_col_0-1024x791.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/soft-division_sabo_dezeen_2364_col_3-819x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/soft-division_sabo_dezeen_2364_col_11-1187x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/soft-division_sabo_dezeen_2364_col_16-1187x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/soft-division_sabo_dezeen_2364_col_18-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/soft-division_sabo_dezeen_2364_col_19-1187x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/07/sabo-project-soft-divisions-apartment-renovation-lower-east-side",
+     "source": 2,
+     "tags": "Interiors · Exclusives · Apartments · USA · New York City · SABO Project · Lower East Side · New York",
+     "title": "SABO Project \"softens divisions\" inside Manhattan apartment"
+    },
+    {
+     "area": "room",
+     "at": 1793878200000,
+     "id": "net-36e9bb05477dcc15d1bf3339",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/linehouse-jen-hotel-interiors-hangzhou-china_dezeen_1704_col_sq-1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/linehouse-jen-hotel-interiors-hangzhou-china_dezeen_1704_col_66-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/linehouse-jen-hotel-interiors-hangzhou-china_dezeen_1704_col_0-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/linehouse-jen-hotel-interiors-hangzhou-china_dezeen_1704_col_1-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/linehouse-jen-hotel-interiors-hangzhou-china_dezeen_1704_col_2-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/linehouse-jen-hotel-interiors-hangzhou-china_dezeen_1704_col_3-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/linehouse-jen-hotel-interiors-hangzhou-china_dezeen_1704_col_4-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/linehouse-jen-hotel-interiors-hangzhou-china_dezeen_1704_col_5-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/linehouse-jen-hotel-interiors-hangzhou-china_dezeen_1704_col_6-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/linehouse-jen-hotel-interiors-hangzhou-china_dezeen_1704_col_7-1024x724.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/05/linehouse-jen-hotel-hangzhou",
+     "source": 2,
+     "tags": "all · Interiors · Exclusives · China · Hangzhou · Hotels · Linehouse",
+     "title": "Linehouse reimagines industrial aesthetics for Jen Hangzhou hotel in Kohn Pedersen Fox-designed building"
+    },
+    {
+     "area": "arch",
+     "at": 1793797243000,
+     "id": "net-5710ee0c469267893cf5e555",
+     "images": [
+      "https://design-milk.com/images/2026/10/Dyna-ModernBeachHouse-Giammarco-351-e1793109574845-1500x1000.jpg",
+      "https://design-milk.com/images/2026/10/Dyna-ModernBeachHouse-Giammarco-201-800x533.jpg",
+      "https://design-milk.com/images/2026/10/Dyna-ModernBeachHouse-Giammarco-051-800x533.jpg",
+      "https://design-milk.com/images/2026/10/Dyna-ModernBeachHouse-Giammarco-341-e1793067383277-800x533.jpg",
+      "https://design-milk.com/images/2026/10/Dyna-ModernBeachHouse-Giammarco-03-800x533.jpg",
+      "https://design-milk.com/images/2026/10/Dyna-ModernBeachHouse-Giammarco-06-800x1120.jpg",
+      "https://design-milk.com/images/2026/10/Dyna-ModernBeachHouse-Giammarco-13-800x1035.jpg",
+      "https://design-milk.com/images/2026/10/Dyna-ModernBeachHouse-Giammarco-19-e1793067513508-800x533.jpg",
+      "https://design-milk.com/images/2026/10/Dyna-ModernBeachHouse-Giammarco-182-800x533.jpg",
+      "https://design-milk.com/images/2026/10/Dyna-ModernBeachHouse-Giammarco-16-800x533.jpg"
+     ],
+     "link": "https://design-milk.com/seattle-floating-home-hoshide-wanzer",
+     "source": 1,
+     "tags": "Architecture · Interior Design · Main · architectural design · Dyna Builders · floating house · Hoshide Wanzer Architects · seattle · waterfront homes",
+     "title": "A Modern Seattle Floating Home Takes Coastal Living to New Heights"
+    },
+    {
+     "area": "room",
+     "at": 1793685600000,
+     "id": "net-df2ccca6e18f5314f8a21b19",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/10/hey-batek-architekten-orthodontists_dezeen_2364_sq_0-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/hey-batek-architekten-orthodontists_dezeen_2364_col_0-819x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/hey-batek-architekten-orthodontists_dezeen_2364_col_10-819x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/hey-batek-architekten-orthodontists_dezeen_2364_col_1-819x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/hey-batek-architekten-orthodontists_dezeen_2364_col_2-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/hey-batek-architekten-orthodontists_dezeen_2364_col_3-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/hey-batek-architekten-orthodontists_dezeen_2364_col_4-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/hey-batek-architekten-orthodontists_dezeen_2364_col_5-819x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/hey-batek-architekten-orthodontists_dezeen_2364_col_6-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/hey-batek-architekten-orthodontists_dezeen_2364_col_7-1024x768.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/03/batek-architekten-hey-orthodontic-clinic",
+     "source": 2,
+     "tags": "all · Interiors · Germany · Berlin · Dentists · Batek Architekten",
+     "title": "Batek Architekten designs Berlin orthodontic clinic that looks more like a boutique or gallery"
+    },
+    {
+     "area": "room",
+     "at": 1793618100000,
+     "id": "net-11946976adf5389d60641f3f",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/jaguar-flagship-store-knightsbridge-london-type-01_dezeen_2364_sq_25-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/jaguar-flagship-store-knightsbridge-london-type-01_dezeen_2364_col_37-300x225.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/jaguar-flagship-store-knightsbridge-london-type-01_dezeen_2364_col_26-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/jaguar-flagship-store-knightsbridge-london-type-01_dezeen_2364_col_21-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/jaguar-flagship-store-knightsbridge-london-type-01_dezeen_2364_col_19-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/jaguar-flagship-store-knightsbridge-london-type-01_dezeen_2364_col_27-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/jaguar-flagship-store-knightsbridge-london-type-01_dezeen_2364_col_24-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/jaguar-flagship-store-knightsbridge-london-type-01_dezeen_2364_col_28-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/jaguar-flagship-store-knightsbridge-london-type-01_dezeen_2364_col_32-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/jaguar-flagship-store-knightsbridge-london-type-01_dezeen_2364_col_34-1024x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/02/jaguar-flagship-store-knightsbridge-london-type-01",
+     "source": 2,
+     "tags": "all · Interiors · London · UK · England · Showrooms · Jaguar",
+     "title": "Jaguar designs Knightsbridge flagship to be \"physical expression\" of Type 01 electric car"
+    }
+   ],
+   "guide": "在两件作品里各找一处材料接缝。留缝、压边和转角会让你对材料的厚度产生什么判断？ 看建筑项目时，退到街对面，比较远近两个尺度下的入口。",
+   "task": "取两张不同质感的纸，分别试一次搭接与平接。",
+   "title": "材料的相遇"
+  },
+  "2026-11-15": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "room",
+     "at": 1794582753000,
+     "id": "net-43e0a2219c84f4bb50d6727e",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/ferrari-new-york-formafantasma-gonzalez-haase_dezeen_2364_sq-1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/ferrari-new-york-formafantasma-gonzalez-haase_dezeen_2364_col_1-300x225.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/ferrari-new-york-formafantasma-gonzalez-haase_dezeen_2364_col_1-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/ferrari-new-york-formafantasma-gonzalez-haase_dezeen_2364_col_2-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/ferrari-new-york-formafantasma-gonzalez-haase_dezeen_2364_col_0-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/ferrari-new-york-formafantasma-gonzalez-haase_dezeen_2364_col_3-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/ferrari-new-york-formafantasma-gonzalez-haase_dezeen_2364_col_4-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/ferrari-new-york-formafantasma-gonzalez-haase_dezeen_2364_col_5-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/ferrari-new-york-formafantasma-gonzalez-haase_dezeen_2364_col_6-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/ferrari-new-york-formafantasma-gonzalez-haase_dezeen_2364_col_7-1024x768.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/13/formafantasma-ferrari-new-york-gonzalez-haase-aas",
+     "source": 2,
+     "tags": "all · Interiors · Retail · USA · Formafantasma · Ferrari · New York City · SoHo · Gonzalez Haase AAS",
+     "title": "First Ferrari Style flagship store in New York features metallic facade"
+    },
+    {
+     "area": "room",
+     "at": 1794481200000,
+     "id": "net-26df589bc0ae4a948a895310",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/cloudhaus-hotel-chongqing-chinaroomoo-design-studio-sq_dezeen_2364_col_1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cloudhaus-hotel-chongqing-chinaroomoo-design-studio_dezeen_2364_col_12-682x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cloudhaus-hotel-chongqing-chinaroomoo-design-studio_dezeen_2364_col_10-1024x774.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cloudhaus-hotel-chongqing-chinaroomoo-design-studio_dezeen_2364_col_11-1024x774.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cloudhaus-hotel-chongqing-chinaroomoo-design-studio_dezeen_2364_col_13-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cloudhaus-hotel-chongqing-chinaroomoo-design-studio_dezeen_2364_col_3-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cloudhaus-hotel-chongqing-chinaroomoo-design-studio_dezeen_2364_col_12-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cloudhaus-hotel-chongqing-chinaroomoo-design-studio_dezeen_2364_col_0-1024x769.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cloudhaus-hotel-chongqing-chinaroomoo-design-studio_dezeen_2364_col_2-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cloudhaus-hotel-chongqing-chinaroomoo-design-studio_dezeen_2364_col_1-1152x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/12/cloudhaus-hotel-bamboo-roomoo-chongqing-china",
+     "source": 2,
+     "tags": "all · Interiors · China · Bamboo · Hotels · Chongqing · RooMoo",
+     "title": "RooMoo transforms abandoned mountain cabins into hotel in China"
+    },
+    {
+     "area": "room",
+     "at": 1794420000000,
+     "id": "net-99c9fba70773a595f5656745",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/moon-gang-bali-ysg-studio_dezeen_2364_sq-1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/moon-gang-bali-ysg-studio_dezeen_2364_col_0-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/moon-gang-bali-ysg-studio_dezeen_2364_col_0-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/moon-gang-bali-ysg-studio_dezeen_2364_hero-1024x576.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/moon-gang-bali-ysg-studio_dezeen_2364_col_11-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/moon-gang-bali-ysg-studio_dezeen_2364_col_10-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/moon-gang-bali-ysg-studio_dezeen_2364_col_3-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/moon-gang-bali-ysg-studio_dezeen_2364_col_4-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/moon-gang-bali-ysg-studio_dezeen_2364_col_5-1097x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/moon-gang-bali-ysg-studio_dezeen_2364_col_6-1024x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/11/ysg-moong-gang-hotel-bali",
+     "source": 2,
+     "tags": "Interiors · Bali · Indonesia · Hotels · Boutique hotels · YSG",
+     "title": "YSG creates Bali wellness hotel with DJ station"
+    },
+    {
+     "area": "room",
+     "at": 1794393000000,
+     "id": "net-9b41a2dc6b32a75888e84a6e",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/not-a-hotel-architects-tokyo-office_dezeen_2364_col_sq1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/not-a-hotel-architects-tokyo-office_dezeen_2364_col_2-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/not-a-hotel-architects-tokyo-office_dezeen_2364_col_10-1024x702.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/not-a-hotel-architects-tokyo-office_dezeen_2364_col_11-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/not-a-hotel-architects-tokyo-office_dezeen_2364_col_9-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/not-a-hotel-architects-tokyo-office_dezeen_2364_col_8-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/not-a-hotel-architects-tokyo-office_dezeen_2364_col_7-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/not-a-hotel-architects-tokyo-office_dezeen_2364_col_6-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/not-a-hotel-architects-tokyo-office_dezeen_2364_col_5-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/not-a-hotel-architects-tokyo-office_dezeen_2364_col_4-1024x683.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/11/not-a-hotel-architects-brutalist-tokyo-warehouse-office",
+     "source": 2,
+     "tags": "all · Interiors · Japan · Tokyo · Office architecture · Jean Prouvé · Not A Hotel · Nigo",
+     "title": "Not a Hotel Architects converts brutalist Tokyo warehouse into own office and headquarters"
+    },
+    {
+     "area": "stage",
+     "at": 1794391200000,
+     "id": "net-1fec4d864e312a5dcf94395a",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/zaha-hadid-architecture-of-performance-exhibition-foundation-london-architecture-stage-design_dezeen_2364_sq-1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/zaha-hadid-architecture-of-performance-exhibition-foundation-london-architecture-stage-design-building_dezeen_2364_col_2-300x240.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/zaha-hadid-architecture-of-performance-exhibition-foundation-london-architecture-stage-design-building_dezeen_2364_col_3-682x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/zaha-hadid-architecture-of-performance-exhibition-foundation-london-architecture-stage-design-building_dezeen_2364_col_1-819x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/10/zaha-hadid-foundation-cultural-hub-london-sq_dezeen_2364_col_0-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/zaha-hadid-architecture-of-performance-exhibition-foundation-london-architecture-stage-design_dezeen_2364_col_0-300x214.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/zaha-hadid-architecture-of-performance-exhibition-foundation-london-architecture-stage-design_dezeen_2364_col_1-300x214.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/zaha-hadid-architecture-of-performance-exhibition-foundation-london-architecture-stage-design_dezeen_2364_col_3-300x214.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/zaha-hadid-architecture-of-performance-exhibition-foundation-london-architecture-stage-design_dezeen_2364_col_2-300x214.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/zaha-hadid-architecture-of-performance-exhibition-foundation-london-architecture-stage-design_dezeen_2364_col_4-300x214.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/11/zaha-hadid-foundation-stage-design",
+     "source": 3,
+     "tags": "all · Architecture · ZHA (formerly Zaha Hadid Architects) · Exhibitions · Set and stage design",
+     "title": "Five little-known stage designs from the archives of Zaha Hadid"
+    },
+    {
+     "area": "stage",
+     "at": 1794556800000,
+     "id": "net-3d97c72b07edca7f0497cdec",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/Marburger_sq1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/marburger-1_dezeen_2364_col_0-677x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/Marburger-2_dezeen_2364_col_0-676x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/Marburger-3_dezeen_2364_col_0-300x201.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/Marburger-4_dezeen_2364_col_0-760x1024.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/13/marburger-farm-antique-design-show",
+     "source": 2,
+     "tags": "Furniture · all · Lighting · Architecture · Interiors · Design · Promotions · Videos · Wood · Exhibition design · Texas · Videos by Dezeen",
+     "title": "Texas antique and design show unveils new exhibition building made from salvaged materials"
+    }
+   ],
+   "guide": "在两件作品里各找一处材料接缝。留缝、压边和转角会让你对材料的厚度产生什么判断？ 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "取两张不同质感的纸，分别试一次搭接与平接。",
+   "title": "材料的相遇"
+  },
+  "2026-11-22": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "room",
+     "at": 1795284000000,
+     "id": "net-d885047f42733cb9ada5c55b",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/miami-beach-pied-a-terre_evan-edward_dezeen_sq1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/miami-beach-pied-a-terre_evan-edward_dezeen_2364_col_10-300x225.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/miami-beach-pied-a-terre_evan-edward_dezeen_2364_col_14-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/miami-beach-pied-a-terre_evan-edward_dezeen_2364_col_16-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/miami-beach-pied-a-terre_evan-edward_dezeen_2364_col_17-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/miami-beach-pied-a-terre_evan-edward_dezeen_2364_col_18-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/miami-beach-pied-a-terre_evan-edward_dezeen_2364_col_19-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/miami-beach-pied-a-terre_evan-edward_dezeen_2364_col_26-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/miami-beach-pied-a-terre_evan-edward_dezeen_2364_col_27-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/miami-beach-pied-a-terre_evan-edward_dezeen_2364_col_35-1024x768.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/21/evan-edward-miami-beach-pied-a-terre-apartment-renovation",
+     "source": 2,
+     "tags": "all · Interiors · Exclusives · Residential architecture and interiors · Apartments · USA · Florida · Miami Beach",
+     "title": "Evan Edward designs \"seductive\" Miami Beach pied-à-terre"
+    },
+    {
+     "area": "room",
+     "at": 1794938400000,
+     "id": "net-a46e1abf87596950d7d7ca98",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/the-teahouse_perron_dezeen_sq1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/the-teahouse_perron_dezeen_2364_col_7-768x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/the-teahouse_perron_dezeen_2364_col_18-1024x657.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/the-teahouse_perron_dezeen_2364_col_19-1024x569.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/the-teahouse_perron_dezeen_2364_col_17-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/the-teahouse_perron_dezeen_2364_col_15-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/the-teahouse_perron_dezeen_2364_col_11-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/the-teahouse_perron_dezeen_2364_col_12-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/the-teahouse_perron_dezeen_2364_col_13-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/the-teahouse_perron_dezeen_2364_col_3-1152x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/17/perron-kitchen-interior-renovation-quebec-canada",
+     "source": 2,
+     "tags": "Interiors · Exclusives · Residential architecture and interiors · Canada · Kitchens · Québec · Tea",
+     "title": "Perron shapes Quebec kitchen around tea collection"
+    },
+    {
+     "area": "room",
+     "at": 1794906000000,
+     "id": "net-67dc5aa613edf9f5c42cb589",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/xinu-tokyo-esrawe-studio-cadena-concepts-sq_dezeen_2364_col_0-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/xinu-tokyo-esrawe-studio-cadena-concepts_dezeen_2364_col_8-760x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/xinu-tokyo-esrawe-studio-cadena-concepts-drawings_dezeen_2364_col_2-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/xinu-tokyo-esrawe-studio-cadena-concepts-drawings_dezeen_2364_col_4-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/xinu-tokyo-esrawe-studio-cadena-concepts-drawings_dezeen_2364_col_3-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/xinu-tokyo-esrawe-studio-cadena-concepts-drawings_dezeen_2364_col_0-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/xinu-tokyo-esrawe-studio-cadena-concepts-drawings_dezeen_2364_col_1-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/xinu-tokyo-esrawe-studio-cadena-concepts_dezeen_2364_col_8-1140x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/xinu-tokyo-esrawe-studio-cadena-concepts_dezeen_2364_col_6-1149x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/xinu-tokyo-esrawe-studio-cadena-concepts_dezeen_2364_col_21-818x1024.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/17/xinu-tokyo-esrawe-studio-cadena-concepts",
+     "source": 2,
+     "tags": "all · Interiors · Exclusives · Japan · Tokyo · Retail · Hector Esrawe · Shops · Esrawe Studio",
+     "title": "Black timber elements traverse concrete fragrance store in Tokyo"
+    },
+    {
+     "area": "room",
+     "at": 1794895200000,
+     "id": "net-b2de722f532ac74111490e9a",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/Isern-Serra-colour-blocked-interior-Circl_dezeen_2364_col_0-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/Isern-Serra-colour-blocked-interior-Circl_dezeen_2364_col_1-1-300x225.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/Isern-Serra-colour-blocked-interior-Circl_dezeen_2364_col_48-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/Isern-Serra-colour-blocked-interior-Circl_dezeen_2364_col_49-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/Isern-Serra-colour-blocked-interior-Circl_dezeen_2364_col_2-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/Isern-Serra-colour-blocked-interior-Circl_dezeen_2364_col_1-1-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/Isern-Serra-colour-blocked-interior-Circl_dezeen_2364_col_2-1-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/Isern-Serra-colour-blocked-interior-Circl_dezeen_2364_col_4-1-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/Isern-Serra-colour-blocked-interior-Circl_dezeen_2364_col_6-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/Isern-Serra-colour-blocked-interior-Circl_dezeen_2364_col_4-1152x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/17/isern-serra-designs-barcelona-pilates-studio-circl",
+     "source": 2,
+     "tags": "all · Interiors · Spain · Barcelona · Cafes · Studios · Yoga · Wellness centres · Isern Serra",
+     "title": "Isern Serra designs bold colour-blocked interiors for Barcelona pilates studio"
+    },
+    {
+     "area": "stage",
+     "at": 1794823200000,
+     "id": "net-a995be00a90cb01bbb040251",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/life-behind-the-walls-north-korea-exhibition-b2-architecture-prague-sq_dezeen_2364_col_5-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/life-behind-the-walls-north-korea-exhibition-b2-architecture-prague_dezeen_2364_col_5-768x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/life-behind-the-walls-north-korea-exhibition-b2-architecture-prague_dezeen_2364_col_1-768x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/life-behind-the-walls-north-korea-exhibition-b2-architecture-prague_dezeen_2364_col_4-768x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/life-behind-the-walls-north-korea-exhibition-b2-architecture-prague_dezeen_2364_col_2-768x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/life-behind-the-walls-north-korea-exhibition-b2-architecture-prague_dezeen_2364_col_3-768x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/life-behind-the-walls-north-korea-exhibition-b2-architecture-prague_dezeen_2364_col_6-300x225.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/life-behind-the-walls-north-korea-exhibition-b2-architecture-prague_dezeen_2364_col_11-768x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/life-behind-the-walls-north-korea-exhibition-b2-architecture-prague_dezeen_2364_col_8-300x225.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/life-behind-the-walls-north-korea-exhibition-b2-architecture-prague_dezeen_2364_col_13-768x1024.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/16/life-behind-the-walls-north-korea-exhibition-b2-architecture-prague",
+     "source": 2,
+     "tags": "all · Interiors · Design · Czech Republic · Prague · Exhibition design · Exhibitions · North Korea",
+     "title": "B2 Architecture turns North Korean defector testimonies into Prague exhibition"
+    },
+    {
+     "area": "room",
+     "at": 1794819600000,
+     "id": "net-ee4386ff72553d9d5ae56f99",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/lumea-bathroom-pepper-well_dezeen_2364_sq_0-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/lumea-bathroom-pepper-well_dezeen_2364_col_7-768x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/lumea-bathroom-pepper-well_dezeen_2364_col_0-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/lumea-bathroom-pepper-well_dezeen_2364_col_1-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/lumea-bathroom-pepper-well_dezeen_2364_col_2-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/lumea-bathroom-pepper-well_dezeen_2364_col_3-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/lumea-bathroom-pepper-well_dezeen_2364_col_4-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/lumea-bathroom-pepper-well_dezeen_2364_col_5-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/lumea-bathroom-pepper-well_dezeen_2364_col_6-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/lumea-bathroom-pepper-well_dezeen_2364_col_7-1152x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/16/lumeah-bathroom-renovation-paul-couch-house-pepper-well",
+     "source": 2,
+     "tags": "all · Interiors · Australia · Concrete · Bathrooms · Renovations · Victoria",
+     "title": "Pepper & Well designs bathroom that mimics concrete architecture of Paul Couch house"
+    },
+    {
+     "area": "arch",
+     "at": 1795038853000,
+     "id": "net-ca86b24b825d69e90ce0b296",
+     "images": [
+      "https://design-milk.com/images/2026/11/FernandoFarfan_Antara_26-1-e1795038767697.jpg",
+      "https://design-milk.com/images/2026/11/FernandoFarfan_Antara_06-800x1066.jpg",
+      "https://design-milk.com/images/2026/11/FernandoFarfan_Antara_14-800x1066.jpg",
+      "https://design-milk.com/images/2026/11/FernandoFarfan_Antara_26-800x1066.jpg",
+      "https://design-milk.com/images/2026/11/FernandoFarfan_Antara_11-1-800x1066.jpg",
+      "https://design-milk.com/images/2026/11/FernandoFarfan_Antara_01-800x1066.jpg",
+      "https://design-milk.com/images/2026/11/FernandoFarfan_Antara_08-800x1066.jpg"
+     ],
+     "link": "https://design-milk.com/carsten-holler-mexico-city-slides",
+     "source": 1,
+     "tags": "Architecture · Art · Main",
+     "title": "Carsten Höller’s Monumental Slides Bring Play to Mexico City"
+    }
+   ],
+   "guide": "想象访客站在门口，判断哪些生活痕迹一眼可见。对照另一座住宅，比较它们处理私密性的方式。 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "用一张纸遮住图中一个开口，观察视线的终点如何变化。",
+   "title": "日常的边界"
+  },
+  "2026-11-29": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "room",
+     "at": 1795888800000,
+     "id": "net-273643121c71b3584ca56643",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/delano-miami-beach-penthouse_elastic-architects_dezeen_sq1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/delano-miami-beach_elastic-architects_dezeen_2364_col_34-300x225.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/delano-miami-beach_elastic-architects_dezeen_2364_col_28-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/delano-miami-beach_elastic-architects_dezeen_2364_col_30-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/delano-miami-beach_elastic-architects_dezeen_2364_col_33-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/delano-miami-beach_elastic-architects_dezeen_2364_col_31-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/delano-miami-beach_elastic-architects_dezeen_2364_col_23-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/delano-miami-beach_elastic-architects_dezeen_2364_col_22-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/delano-miami-beach_elastic-architects_dezeen_2364_col_25-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/delano-miami-beach_elastic-architects_dezeen_2364_col_21-1152x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/28/elastic-architects-theatrical-penthouse-delano-miami-beach",
+     "source": 2,
+     "tags": "all · Interiors · Exclusives · USA · Hotels · Florida · Penthouses · Miami Beach",
+     "title": "Elastic Architects designs \"theatrical\" penthouse suites for Delano Miami Beach"
+    },
+    {
+     "area": "room",
+     "at": 1795642347000,
+     "id": "net-fa5250e324a71e347d80ee1b",
+     "images": [
+      "https://design-milk.com/images/2026/11/3.-Abbe-Fenimore-e1795550312517-1500x1000.jpg",
+      "https://design-milk.com/images/2026/11/4.-Abbe-Fenimore-800x1000.jpg",
+      "https://design-milk.com/images/2026/11/8.-Mimi-Meacham1-800x1202.png",
+      "https://design-milk.com/images/2026/11/7.-Mimi-Meacham-800x1202.png",
+      "https://design-milk.com/images/2026/11/10.-Eddie-Maestri-800x1000.jpg",
+      "https://design-milk.com/images/2026/11/2.-Abbe-Fenimore-800x1199.jpg",
+      "https://design-milk.com/images/2026/11/9.-Mimi-Meacham-800x1202.png",
+      "https://design-milk.com/images/2026/11/1.-Abbe-Fenimore-800x1000.jpg",
+      "https://design-milk.com/images/2026/11/6.-Mimi-Meacham-800x522.png",
+      "https://design-milk.com/images/2026/11/5.-Abbe-Fenimore-800x1200.jpg"
+     ],
+     "link": "https://design-milk.com/burlwood-modern-interiors",
+     "source": 0,
+     "tags": "Home Furnishings · Interior Design · Main · Burlwood · design trends · home furnishings",
+     "title": "Burlwood Is Making a Comeback With a Modern Twist"
+    },
+    {
+     "area": "room",
+     "at": 1795510800000,
+     "id": "net-381615209d442aa68e6991f3",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-de-las-lavanderas-raul-sanchez-architects-barcelona_dezeen_2364_col_sq1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-de-las-lavanderas-raul-sanchez-architects-barcelona_dezeen_2364_col_33-300x288.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-de-las-lavanderas-raul-sanchez-architects_dezeen_2364_col_0-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-de-las-lavanderas-raul-sanchez-architects_dezeen_2364_col_1-1024x705.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-de-las-lavanderas-raul-sanchez-architects_dezeen_2364_col_2-1024x705.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-de-las-lavanderas-raul-sanchez-architects_dezeen_2364_col_3-924x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-de-las-lavanderas-raul-sanchez-architects_dezeen_2364_col_4-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-de-las-lavanderas-raul-sanchez-architects_dezeen_2364_col_5-1024x606.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-de-las-lavanderas-raul-sanchez-architects-barcelona_dezeen_2364_col_0-938x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-de-las-lavanderas-raul-sanchez-architects-barcelona_dezeen_2364_col_1-1054x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/24/raul-sanchez-architects-casa-de-las-lavanderas",
+     "source": 2,
+     "tags": "all · Interiors · Spain · Barcelona · Renovations · Adaptive reuse · Raúl Sánchez Architects",
+     "title": "Raúl Sánchez Architects transforms laundry into light-filled Barcelona home"
+    },
+    {
+     "area": "room",
+     "at": 1795500000000,
+     "id": "net-c58d2844b738cc665cc92241",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/sq-mason-and-fifth-belsize-park_dezeen_2364_col_0-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/mason-and-fifth-belsize-park_dezeen_2364_col_10-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/mason-and-fifth-belsize-park_dezeen_2364_col_0-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/mason-and-fifth-belsize-park_dezeen_2364_col_1-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/mason-and-fifth-belsize-park_dezeen_2364_col_2-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/mason-and-fifth-belsize-park_dezeen_2364_col_3-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/hero-mason-and-fifth-belsize-park_dezeen_2364_col_0-1024x576.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/mason-and-fifth-belsize-park_dezeen_2364_col_4-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/mason-and-fifth-belsize-park_dezeen_2364_col_5-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/mason-and-fifth-belsize-park_dezeen_2364_col_6-1024x683.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/24/mason-and-fifth-belsize-park",
+     "source": 2,
+     "tags": "Interiors · London · UK · Hotels · Guesthouses · Holloway Li",
+     "title": "Mason & Fifth's Belsize Park guesthouse was designed to be “domestic and low-impact”"
+    },
+    {
+     "area": "room",
+     "at": 1795462647000,
+     "id": "net-4a3a25236a6e219510082647",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-magnolia-jaime-ortiz-monasterio-andres-gutierrez_dezeen_2364_sq-1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-magnolia-jaime-ortiz-monasterio-andres-gutierrez_dezeen_2364_col_16-683x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-magnolia-jaime-ortiz-monasterio-andres-gutierrez_dezeen_2364_col_0-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-magnolia-jaime-ortiz-monasterio-andres-gutierrez_dezeen_2364_col_1-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-magnolia-jaime-ortiz-monasterio-andres-gutierrez_dezeen_2364_col_2-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-magnolia-jaime-ortiz-monasterio-andres-gutierrez_dezeen_2364_col_3-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-magnolia-jaime-ortiz-monasterio-andres-gutierrez_dezeen_2364_col_4-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-magnolia-jaime-ortiz-monasterio-andres-gutierrez_dezeen_2364_col_5-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-magnolia-jaime-ortiz-monasterio-andres-gutierrez_dezeen_2364_col_6-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/casa-magnolia-jaime-ortiz-monasterio-andres-gutierrez_dezeen_2364_col_7-1024x683.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/23/estudio-a-g-casa-magnolia-mexico-city",
+     "source": 2,
+     "tags": "all · Interiors · Mexico City · USA · Mexico · AG Studio",
+     "title": "Estudio A-G uses colour to update 1960s book-lined house in Mexico City"
+    },
+    {
+     "area": "stage",
+     "at": 1795424400000,
+     "id": "net-05d1bb011cc781778faff700",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/sturdy-j-cole-the-fall-off-tour-set-sq_dezeen_2364_col_0-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/sturdy-j-cole-the-fall-off-tour-set_dezeen_2364_col_3-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/sturdy-j-cole-the-fall-off-tour-set_dezeen_2364_col_1-300x225.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/03/stufish-dave-concert-london-sq_dezeen_2364_col_1-191x191.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/23/sturdy-j-cole-the-fall-off-world-tour-set-design",
+     "source": 3,
+     "tags": "all · Design · Set and stage design",
+     "title": "Sturdy backs J Cole’s set with neoclassical landmark from rapper’s hometown"
+    }
+   ],
+   "guide": "想象访客站在门口，判断哪些生活痕迹一眼可见。对照另一座住宅，比较它们处理私密性的方式。 看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。",
+   "task": "用一张纸遮住图中一个开口，观察视线的终点如何变化。",
+   "title": "日常的边界"
+  },
+  "2026-12-06": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "room",
+     "at": 1796115600000,
+     "id": "net-73bb1c9ee427149d91397be6",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/cafe-ballet-studio-popelo_dezeen_2364_col_sq2-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cafe-ballet-studio-popelo_dezeen_2364_col_8-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cafe-ballet-studio-popelo_dezeen_2364_col_0-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cafe-ballet-studio-popelo_dezeen_2364_col_1-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cafe-ballet-studio-popelo_dezeen_2364_col_2-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cafe-ballet-studio-popelo_dezeen_2364_col_3-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cafe-ballet-studio-popelo_dezeen_2364_col_4-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cafe-ballet-studio-popelo_dezeen_2364_col_6-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cafe-ballet-studio-popelo_dezeen_2364_col_5-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/cafe-ballet-studio-popelo_dezeen_2364_col_7-1024x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/01/cafe-ballet-bar-dalston-london-studio-popelo",
+     "source": 2,
+     "tags": "all · Interiors · London · UK · England · Bars · Mirrors",
+     "title": "Dalston's compact Café Ballet is wrapped in mirrors and LED screens"
+    },
+    {
+     "area": "room",
+     "at": 1796493600000,
+     "id": "net-44e53b11da9d8bc178da6321",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager-company_dezeen_sq1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_1-300x209.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_2-1024x654.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_5-1024x672.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_6-1024x721.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_4-1024x675.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_8-1024x702.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_11-1024x762.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_23-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/public-west-hollywood_ian-schrager_dezeen_2364_col_24-1024x768.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/05/ian-schrager-public-west-hollywood-hotel",
+     "source": 2,
+     "tags": "all · Interiors · Los Angeles · California · USA · Hotels · Hollywood · Ian Schrager",
+     "title": "Ian Schrager opens \"anti-design\" Public West Hollywood hotel"
+    },
+    {
+     "area": "room",
+     "at": 1796014800000,
+     "id": "net-9bcf9b2dfcd91651291d6aef",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/H2R-Brau-ICD-Brookfield_dezeen_2364_col_sq-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/H2R-Brau-ICD-Brookfield_dezeen_2364_col_18-683x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/H2R-Brau-ICD-Brookfield_dezeen_2364_col_0-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/H2R-Brau-ICD-Brookfield_dezeen_2364_col_9-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/H2R-Brau-ICD-Brookfield_dezeen_2364_col_14-683x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/H2R-Brau-ICD-Brookfield_dezeen_2364_col_12-683x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/H2R-Brau-ICD-Brookfield_dezeen_2364_col_19-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/H2R-Brau-ICD-Brookfield_dezeen_2364_col_0-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/H2R-Brau-ICD-Brookfield_dezeen_2364_col_1-1024x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/H2R-Brau-ICD-Brookfield_dezeen_2364_col_2-1024x683.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/11/30/h2r-retro-design-tactile-beauty-salon-dubai",
+     "source": 2,
+     "tags": "all · Interiors · Promotions · Dubai · Salons · United Arab Emirates",
+     "title": "H2R draws on retro design for tactile beauty salon with sculptural details"
+    },
+    {
+     "area": "stage",
+     "at": 1796130011000,
+     "id": "net-11684dd36307dc571bb7f646",
+     "images": [
+      "https://design-milk.com/images/2026/11/laberintos-radnor-18.jpg",
+      "https://design-milk.com/images/2026/11/laberintos-radnor-2.jpg",
+      "https://design-milk.com/images/2026/11/laberintos-radnor-4.jpg",
+      "https://design-milk.com/images/2026/11/laberintos-radnor-7.jpg",
+      "https://design-milk.com/images/2026/11/laberintos-radnor-12.jpg",
+      "https://design-milk.com/images/2026/11/laberintos-radnor-13-800x1000.jpg",
+      "https://design-milk.com/images/2026/11/laberintos-radnor-15.jpg",
+      "https://design-milk.com/images/2026/11/laberintos-radnor-19.jpg"
+     ],
+     "link": "https://design-milk.com/lucas-cantu-laberintos-rugs",
+     "source": 6,
+     "tags": "Home Furnishings · Main · archaeology · Beaux-Arts · BROOK&LYN · Brooklyn Tower · Dime Savings Bank · Downtown Brooklyn · GoodWeave · hand-knotted rugs · installation · Laberintos",
+     "title": "Lucas Cantú Turns Ancient Mexican Ruins Into Sculptural Rugs"
+    },
+    {
+     "area": "arch",
+     "at": 1796220000000,
+     "id": "net-21f208f5248bbb551af279a9",
+     "images": [
+      "https://design-milk.com/images/2026/12/102126-Jaybird9392_Final_V2-1500x1000.jpg",
+      "https://design-milk.com/images/2026/12/102126-Jaybird8311_Final_V2.jpg",
+      "https://design-milk.com/images/2026/12/102126-Jaybird3097_Final_V2.jpg",
+      "https://design-milk.com/images/2026/12/102126-Jaybird3140_Final_V2.jpg"
+     ],
+     "link": "https://design-milk.com/jaybird-midtown-pilates-studio",
+     "source": 1,
+     "tags": "Architecture · Commercial · Main · color · futurestudio · jaybird · pilates · Pilates studio · Toronto · workout",
+     "title": "A Honey-Colored Pilates Studio Turns Up the Design Heat"
+    },
+    {
+     "area": "room",
+     "at": 1796464800000,
+     "id": "net-883add2d715d7207defc1a18",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/neurona-loft-sq-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2022/06/loft-neuronalab_dezeen_2364_col_3-852x571.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/08/haussmann-era-paris-apartment-uchronia-jewellery_dezeen_2364_col_9-852x1278.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/07/casa-sofia_amasa-estudio_dezeen_2364_col_31-852x697.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/12/family-home-in-porto-by-fahr-0213_dezeen_2364_col_4-852x1278.jpg",
+      "https://static-2026.dezeen.com/uploads/2021/01/mo-tel-house_home-renovation-london_office-sm_dezeen_2364_col_34-852x569.jpg",
+      "https://static-2026.dezeen.com/uploads/2023/11/furora-studio-pops-apartment-krakow_dezeen_2364_col_22-852x1278.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/aensemble-brandenberg-house_dezeen_2364_col_0-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2016/07/westbourne-gardens-london-nimtim-architects-apartment-residential-architecture-renovation-victorian-terrace-small-compact-design-megan-taylor-photography_dezeen_936_6-936x1313.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook",
+     "source": 2,
+     "tags": "all · Interiors · Lookbooks · Residential architecture and interiors · Pantone · Colours of the year",
+     "title": "Eight home interiors that embrace the mood of Aqua Splash"
+    },
+    {
+     "area": "room",
+     "at": 1796389219000,
+     "id": "net-989d7f8c114947e36f09303b",
+     "images": [
+      "https://design-milk.com/images/2026/12/DMitchell_FAIR_TheHudsonCompany_LAShowroom_07-1500x1000.jpeg",
+      "https://design-milk.com/images/2026/12/Brad-Ford-portrait-800x619.png",
+      "https://design-milk.com/images/2026/12/SP2025_FieldAndSupply_598_WEB-800x534.jpg",
+      "https://design-milk.com/images/2026/12/20251207_FieldSupplyHolidayMarket_113-1-800x533.jpg",
+      "https://design-milk.com/images/2026/12/NAKASHIMA-SFrances_110113_0140_D-800x504.jpg",
+      "https://design-milk.com/images/2026/12/JapaneseScandinavian-Design-ford_springybanks_0279-2-copy-800x721.jpg",
+      "https://design-milk.com/images/2026/12/NAURE-ford_springybanks_0214-copy-800x836.jpg"
+     ],
+     "link": "https://design-milk.com/friday-five-brad-ford-field-supply",
+     "source": 0,
+     "tags": "Home Furnishings · Interior Design · Main",
+     "title": "Friday Five with Brad Ford: A Lifelong Appreciation for Craft"
+    }
+   ],
+   "guide": "一面镜子能延长空间，也能把本来分开的两桌客人放在同一个视野里。观察 Café Ballet 的镜面和屏幕，试着分辨远处的亮斑来自灯、影像还是反射。",
+   "task": "画两条视线，一条从门口出发，另一条从座位出发，找出镜中会出现什么。",
+   "title": "镜面把房间借给了谁"
+  },
+  "2026-12-13": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "room",
+     "at": 1797098400000,
+     "id": "net-073e07da73f33ad67e0fb0a4",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_sq2-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_14-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_40-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_35-1025x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_34-1025x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_18-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_3-1025x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_6-1025x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_8-1025x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/oscuro-ramen_gap-studio_garcia-de-alba_ponce-arquitectos_dezeen_2364_col_5-1025x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos",
+     "source": 2,
+     "tags": "Interiors · Exclusives · Japanese restaurants · Listening bars · Mexico · Mexico City · Restaurants · Wood",
+     "title": "Mid-century Japanese design informs Oscuro Ramen in Mexico City"
+    },
+    {
+     "area": "room",
+     "at": 1797141600000,
+     "id": "net-8d048ead8ed1843f39cb24bc",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_sq_1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_5-768x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_5-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_8-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_4-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_6-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_0-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_9-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_3-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_col_2-1152x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr",
+     "source": 2,
+     "tags": "all · Interiors · Copenhagen · Denmark · Restaurants · Fast food · Kristina Dam Studio",
+     "title": "Kristina Dam unveils \"refined and distinctive\" chicken shop in Copenhagen"
+    },
+    {
+     "area": "arch",
+     "at": 1797073200000,
+     "id": "net-ecc61e157eb0e2ac8b3f7785",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/hadley-road-community-hub-studio-dera-sq_dezeen_2364_col_2-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/hadley-road-community-hub-studio-dera_dezeen_2364_col_16-819x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/hadley-road-community-hub-studio-dera_dezeen_2364_col_0-300x240.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/hadley-road-community-hub-studio-dera_dezeen_2364_col_1-1024x819.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/hadley-road-community-hub-studio-dera_dezeen_2364_col_4-819x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/hadley-road-community-hub-studio-dera_dezeen_2364_col_5-1024x819.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/hadley-road-community-hub-studio-dera_dezeen_2364_col_6-819x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/hadley-road-community-hub-studio-dera_dezeen_2364_col_18-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/hadley-road-community-hub-studio-dera_dezeen_2364_col_19-819x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/hadley-road-community-hub-studio-dera_dezeen_2364_col_14-819x1024.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/12/hadley-road-community-hub-studio-dera",
+     "source": 5,
+     "tags": "all · Architecture · Exclusives · London · Community centres · Sustainable architecture · Cob · Studio Dera",
+     "title": "Neolithic longhouses inform CobBauge community hub by Studio Dera"
+    },
+    {
+     "area": "room",
+     "at": 1797028002000,
+     "id": "net-42197bb4e14e6cd4bc6fedc1",
+     "images": [
+      "https://design-milk.com/images/2026/12/DMitchell_FAIR_TheHudsonCompany_LAShowroom_17-1500x1072.jpg",
+      "https://design-milk.com/images/2026/12/DMitchell_FAIR_TheHudsonCompany_LAShowroom_01-800x640.jpg",
+      "https://design-milk.com/images/2026/12/DMitchell_FAIR_TheHudsonCompany_LAShowroom_03-800x533.jpg",
+      "https://design-milk.com/images/2026/12/DMitchell_FAIR_TheHudsonCompany_LAShowroom_08-800x571.jpg",
+      "https://design-milk.com/images/2026/12/DMitchell_FAIR_TheHudsonCompany_LAShowroom_09-800x571.jpg",
+      "https://design-milk.com/images/2026/12/DMitchell_FAIR_TheHudsonCompany_LAShowroom_13-800x1000.jpg",
+      "https://design-milk.com/images/2026/12/DMitchell_FAIR_TheHudsonCompany_LAShowroom_14-800x571.jpg",
+      "https://design-milk.com/images/2026/12/DMitchell_FAIR_TheHudsonCompany_LAShowroom_16-800x1067.jpg",
+      "https://design-milk.com/images/2026/12/DMitchell_FAIR_TheHudsonCompany_LAShowroom_19-800x571.jpg",
+      "https://design-milk.com/images/2026/12/DMitchell_FAIR_TheHudsonCompany_LAShowroom_20-800x571.jpg"
+     ],
+     "link": "https://design-milk.com/fair-hudson-company-los-angeles-showroom",
+     "source": 0,
+     "tags": "Home Furnishings · Interior Design · Main",
+     "title": "Fair and The Hudson Company Bring Hudson Valley Craft to Los Angeles"
+    },
+    {
+     "area": "arch",
+     "at": 1796988600000,
+     "id": "net-83aeb2fd6e574fbf83045faf",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/foomann-architects-haines-ii_dezeen_2364_col_3-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/foomann-architects-haines-ii_dezeen_2364_col_3-300x300.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/foomann-architects-haines-ii_dezeen_2364_col_1-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/foomann-architects-haines-ii_dezeen_2364_col_0-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/foomann-architects-haines-ii_dezeen_2364_col_4-1110x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/foomann-architects-haines-ii_dezeen_2364_col_5-1160x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/foomann-architects-haines-ii_dezeen_2364_col_6-1194x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/foomann-architects-haines-ii_dezeen_2364_col_7-1024x661.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/foomann-architects-haines-ii_dezeen_2364_col_8-1024x709.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/foomann-architects-haines-ii_dezeen_2364_col_9-1024x683.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/11/foomann-architects-haines-ii",
+     "source": 5,
+     "tags": "all · Architecture · Residential architecture and interiors · Australia · Restorations · Melbourne · Renovations · Foomann Architects",
+     "title": "Foomann Architects carries out Victorian cottage revamp like a \"good car restoration\""
+    },
+    {
+     "area": "arch",
+     "at": 1796918400000,
+     "id": "net-1d0fad43d0965d01dea9be47",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens-sq_dezeen_2364_col_0-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens-hero_dezeen_2364_col_0-300x169.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens_dezeen_2364_col_26-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens_dezeen_2364_col_8-1024x682.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens_dezeen_2364_col_9-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens_dezeen_2364_col_10-1024x682.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens_dezeen_2364_col_11-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens_dezeen_2364_col_12-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens_dezeen_2364_col_13-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens_dezeen_2364_col_14-1024x701.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens",
+     "source": 5,
+     "tags": "Architecture · News · Abu Dhabi · Frank Gehry · Guggenheim Abu Dhabi · Guggenheim museums · Museums · Saadiyat Island · United Arab Emirates",
+     "title": "Frank Gehry's Guggenheim Abu Dhabi opens to the public"
+    },
+    {
+     "area": "room",
+     "at": 1796677262000,
+     "id": "net-f3d55f7f8a3cbe2ea8c62e1f",
+     "images": [
+      "https://design-milk.com/images/2026/12/1848_Mallard_Lane_Web_Daniel_Isayeff-5-1500x1000.jpg",
+      "https://design-milk.com/images/2026/12/1848_Mallard_Lane_Web_Daniel_Isayeff-33-800x450.jpg",
+      "https://design-milk.com/images/2026/12/1848_Mallard_Lane_Web_Daniel_Isayeff-32-800x1199.jpg",
+      "https://design-milk.com/images/2026/12/1848_Mallard_Lane_Web_Daniel_Isayeff-18-800x1314.jpg",
+      "https://design-milk.com/images/2026/12/1848_Mallard_Lane_Web_Daniel_Isayeff-9-800x534.jpg",
+      "https://design-milk.com/images/2026/12/1848_Mallard_Lane_Web_Daniel_Isayeff-8-800x1142.jpg",
+      "https://design-milk.com/images/2026/12/1848_Mallard_Lane_Web_Daniel_Isayeff-13-800x684.jpg",
+      "https://design-milk.com/images/2026/12/1848_Mallard_Lane_Web_Daniel_Isayeff-25-800x534.jpg",
+      "https://design-milk.com/images/2026/12/1848_Mallard_Lane_Web_Daniel_Isayeff-30-800x534.jpg"
+     ],
+     "link": "https://design-milk.com/mid-century-home-renovation-lauren-thomsen-design",
+     "source": 0,
+     "tags": "Interior Design · Main",
+     "title": "Cascading Gables Reimagine a Mid-Century Home in Pennsylvania"
+    },
+    {
+     "area": "stage",
+     "at": 1796755505000,
+     "id": "net-a6ff8ecc4cb5fc7ec484c0ec",
+     "images": [
+      "https://design-milk.com/images/2026/12/14Mirror-FahimK-6904_V2-1500x1125.jpg",
+      "https://design-milk.com/images/2026/11/bocci-14-mirror-34-800x1000.jpg",
+      "https://design-milk.com/images/2026/11/bocci-14-mirror-43-800x1000.jpg",
+      "https://design-milk.com/images/2026/11/bocci-14-mirror-22-800x1067.jpg",
+      "https://design-milk.com/images/2026/11/bocci-14-mirror-33-800x1000.jpg",
+      "https://design-milk.com/images/2026/11/bocci-14-mirror-37-800x1000.jpg",
+      "https://design-milk.com/images/2026/11/bocci-14-mirror-50-800x533.jpg",
+      "https://design-milk.com/images/2026/11/bocci-14-mirror-6-800x600.jpg"
+     ],
+     "link": "https://design-milk.com/bocci-14-mirror-lighting",
+     "source": 6,
+     "tags": "Home Furnishings · Main · 14 Mirror · 14 series · blown glass · Bocci · Cameranesi Pompili · canada · DEDAR · France · glass · hand-applied finish",
+     "title": "Bocci’s 14 Mirror Lights Blur the Line Between Glass and Mirror"
+    },
+    {
+     "area": "stage",
+     "at": 1796796000000,
+     "id": "net-7dcca3cb243e31371fcee9b4",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_sq-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_9-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_16-683x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_11-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_3-683x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_2-683x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/09/brompton-design-district-rca-design-graduates-one-tool-one-stool-exhibition-london-design-festival-sq-191x191.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws",
+     "source": 4,
+     "tags": "all · Design · Installations · London · UK · garden tools · Exhibition design · Exhibitions · Jasper Morrison",
+     "title": "Spazio Leone replicates Venetian gallery in London for exhibition of saws"
+    },
+    {
+     "area": "room",
+     "at": 1797156000000,
+     "id": "net-6049381224dafec90f1a491c",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2025/07/YOV5IQN99VZ6PY5_24.015.014A-852x802.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/03/heatherhill-beach-house-norm-architects_dezeen_2364_col_38-852x1090.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/awai-no-ya-by-shota-koga-nobuyasu-hattori-_dezeen_2364_col_4-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/02/naturehumaine-palissade-home-quebec_dezeen_2364_col_29-852x1136.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/steven-holl-l-house-hudson_dezeen_2364_col_13-852x802.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/06/rua-polonia-house-brazil_dezeen_2364_col_0-852x639.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/09/johan-sundberg-arkitektur-pine-house-sweden_dezeen_2364_col_17-852x1136.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/08/oatelier-husarik-hut-timber-home-slovakia_dezeen_2364_col_8-852x568.jpg",
+      "https://static-2026.dezeen.com/uploads/2025/02/forstberg-ling-house-with-a-hidden-atrium-denmark_dezeen_2364_col_7-852x1136.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/13/living-rooms-wooden-panelling-organic-touch",
+     "source": 2,
+     "tags": "all · Interiors · Lookbooks · Residential architecture and interiors · Wood",
+     "title": "Eight living rooms where wooden panelling adds an organic touch"
+    },
+    {
+     "area": "arch",
+     "at": 1796986800000,
+     "id": "net-bf5215072f684e13278311eb",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/maya-bird-murphy-jeanne-gang-20x20-interview-sq_dezeen_2364_col_0-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/maya-bird-murphy-jeanne-gang-20x20-interview_dezeen_2364_col_0-300x300.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/maya-bird-murphy-jeanne-gang-20x20-interview_dezeen_2364_col_4-768x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/maya-bird-murphy-jeanne-gang-20x20-interview_dezeen_2364_col_7-300x225.jpg",
+      "https://static-2026.dezeen.com/uploads/2022/10/jeanne-gang-le-prix-charlotte-perriand_dezeen_1704_sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/maya-bird-murphy-jeanne-gang-20x20-interview_dezeen_2364_col_2-300x225.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/maya-bird-murphy-jeanne-gang-20x20-interview_dezeen_2364_col_5-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/maya-bird-murphy-jeanne-gang-20x20-interview_dezeen_2364_col_6-999x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/the-design-summit-maya-bird-murphy-interview_dezeen_2364_col_0-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/maya-bird-murphy-interview_dezeen_2364_col_0-300x200.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/11/maya-bird-murphy-jeanne-gang-20x20-interview",
+     "source": 5,
+     "tags": "20x20 · all · Architecture · Interviews · Studio Gang · Jeanne Gang",
+     "title": "Who is Maya Bird-Murphy? Meet the architect Jeanne Gang says will shape the next 20 years"
+    },
+    {
+     "area": "stage",
+     "at": 1796815500000,
+     "id": "net-c5dd187baeb8c7e017ca25eb",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/ibby-njoya-20x20-interview_dezeen_2364_col_0-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/ibby-njoya-interview-b_dezeen_2364_col_14-768x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/ibby-njoya-interview-b_dezeen_2364_col_12-819x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/ibby-njoya-interview-b_dezeen_2364_col_13-819x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/ibby-njoya-interview-b_dezeen_2364_col_5-300x180.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/ibby-njoya-interview-b_dezeen_2364_col_8-300x169.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/gibby-njoya-interview-b_dezeen_2364_col_0-815x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/ibby-njoya-interview-b_dezeen_2364_col_7-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/ibby-njoya-interview-b_dezeen_2364_col_11-300x196.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/b-ibby-njoya-interview-b_dezeen_2364_col_1-732x1024.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin",
+     "source": 3,
+     "tags": "20x20 · all · Design · Interviews · Set and stage design · Es Devlin",
+     "title": "Who is Ibby Njoya? Introducing Es Devlin’s pick for the most influential designer of the next 20 years"
+    }
+   ],
+   "guide": "把墨西哥城的拉面店与哥本哈根的餐饮空间放在一起。先忽略招牌，找出反复出现的线条和材质。等看完第二个项目，再回忆第一个空间里最容易描述的细节。",
+   "task": "各用三个色块和一条线画出两家店，把品牌文字藏起来让朋友辨认。",
+   "title": "小店里，什么让你记得住"
+  },
+  "2026-12-20": {
+   "backfill": true,
+   "entries": [
+    {
+     "area": "arch",
+     "at": 1797678000000,
+     "id": "net-d7fdd9738662406a7e719509",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_sq-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_col_3-780x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_site-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_plan0-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_plan1-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_plan2-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_plan3-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_section-1024x724.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_col_0-1024x904.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_col_1-1152x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn",
+     "source": 5,
+     "tags": "all · Architecture · France · 3XN · Conference centres · Limestone",
+     "title": "Street bisects limestone-clad conference centre in Nîmes by 3XN"
+    },
+    {
+     "area": "room",
+     "at": 1797746400000,
+     "id": "net-0bce56967f3e1a7b3fb3882e",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_sq-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_34-300x225.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/BA2138-Schluterstrasse33_2.OG-Grundriss-1085x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/BA2138-Schluterstrasse33_3.OG-Grundriss-1085x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_0-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_1-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_2-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_4-1024x768.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_5-1152x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_6-1152x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment",
+     "source": 2,
+     "tags": "all · Interiors · Exclusives · Residential architecture and interiors · Germany · Berlin · Renovations · Batek Architekten",
+     "title": "Batek Architekten adds carrot-pattern stucco and metallic cabinets in Berlin apartment renovation"
+    },
+    {
+     "area": "room",
+     "at": 1797696000000,
+     "id": "net-2286bad82d368d2035109a8c",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sarah-reid_dezeen_sq1-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sara-reid_dezeen_2364_col_11-300x175.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sara-reid_dezeen_2364_col_18-1024x663.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sara-reid_dezeen_2364_col_4-1136x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sara-reid_dezeen_2364_col_13-1117x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sara-reid_dezeen_2364_col_8-825x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sara-reid_dezeen_2364_col_0-1188x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sara-reid_dezeen_2364_col_12-1001x1536.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sara-reid_dezeen_2364_col_14-1024x762.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sara-reid_dezeen_2364_col_15-978x1536.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney",
+     "source": 2,
+     "tags": "all · Interiors · Exclusives · Canada · Office interiors · Toronto",
+     "title": "Newkid's Toronto office features a 24-foot-long table"
+    },
+    {
+     "area": "arch",
+     "at": 1797617442000,
+     "id": "net-eb528bf52f4d2569bdc4bd6c",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/jpg-arq-ibiuna-house-brazil_dezeen_2364_sq-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jpg-arq-ibiuna-house-brazil_dezeen_2364_col_0-300x203.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jpg-arq-ibiuna-house-brazil_dezeen_2364_siteplan-1024x512.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jpg-arq-ibiuna-house-brazil_dezeen_2364_plans-1024x512.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jpg-arq-ibiuna-house-brazil_dezeen_2364_col_0-1024x694.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jpg-arq-ibiuna-house-brazil_dezeen_2364_col_1-1024x705.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jpg-arq-ibiuna-house-brazil_dezeen_2364_col_2-1024x709.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jpg-arq-ibiuna-house-brazil_dezeen_2364_col_3-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jpg-arq-ibiuna-house-brazil_dezeen_2364_col_4-1024x683.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/jpg-arq-ibiuna-house-brazil_dezeen_2364_col_5-1024x723.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/18/jpg-arq-clads-compact-lake-house-with-corrugated-metal-in-sao-paulo",
+     "source": 5,
+     "tags": "all · Architecture · Exclusives · Architecture on stilts · Brazil · Brazilian houses · Corrugated metal · Lake houses · Residential architecture and interiors · São Paulo · Waterfront properties",
+     "title": "JPG.Arq clads compact lake house with corrugated metal in São Paulo"
+    },
+    {
+     "area": "room",
+     "at": 1797538370000,
+     "id": "net-c4d5420eefa1404bdfdf41eb",
+     "images": [
+      "https://design-milk.com/images/2026/12/Gin_Design_Group_Angies_Web_-2-e1797533074590-1500x1000.jpg",
+      "https://design-milk.com/images/2026/12/Gin_Design_Group_Angies_Web_-5-800x1000.jpg",
+      "https://design-milk.com/images/2026/12/Gin_Design_Group_Angies_Web_-28-800x600.jpg",
+      "https://design-milk.com/images/2026/12/Gin_Design_Group_Angies_Web_-291-800x600.jpg",
+      "https://design-milk.com/images/2026/12/Gin_Design_Group_Angies_Web_-10-800x1000.jpg",
+      "https://design-milk.com/images/2026/12/Gin_Design_Group_Angies_Web_-7-800x600.jpg",
+      "https://design-milk.com/images/2026/12/Gin_Design_Group_Angies_Web_-20-800x600.jpg",
+      "https://design-milk.com/images/2026/12/Gin_Design_Group_Angies_Web_-21-800x1067.jpg",
+      "https://design-milk.com/images/2026/12/Gin_Design_Group_Angies_Web_-23-800x1067.jpg",
+      "https://design-milk.com/images/2026/12/Gin_Design_Group_Angies_Web_-6-800x600.jpg"
+     ],
+     "link": "https://design-milk.com/angies-pizza-bar-angie-gin-design-group",
+     "source": 0,
+     "tags": "Architecture · Interior Design · Main · bar design · gin design group · Houston · marble · restaurant design · restaurant interior",
+     "title": "Two Moods, One Roof: Inside Angie’s Pizza and Bar Angie"
+    },
+    {
+     "area": "room",
+     "at": 1797570000000,
+     "id": "net-8b71d0820ff630d76aba5b0d",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/11/havard-cooper-greenwich-village-renovation-programa-film-sq_dezeen_1704_col_0-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/greenwich-village-maisonette-renovation-havard-cooper-programa_dezeen_2364_col_4-752x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/greenwich-village-maisonette-renovation-havard-cooper-programa_dezeen_2364_col_1-877x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/greenwich-village-maisonette-renovation-havard-cooper-programa_dezeen_2364_col_0-743x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/greenwich-village-maisonette-renovation-havard-cooper-programa_dezeen_2364_col_3-765x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/greenwich-village-maisonette-renovation-havard-cooper-programa_dezeen_2364_col_8-736x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/greenwich-village-maisonette-renovation-havard-cooper-programa_dezeen_2364_col_6-682x1024.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/18/havard-cooper-greenwich-village-maisonette-programa",
+     "source": 2,
+     "tags": "Interiors · Promotions · Residential architecture and interiors · Renovations · Software and web design · Programa",
+     "title": "Programa helps Havard Cooper renovate historic Greenwich Village maisonette"
+    },
+    {
+     "area": "stage",
+     "at": 1797584400000,
+     "id": "net-59c0f44ab52c6957c3abe88b",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_sq_2-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_col_0-300x172.jpg",
+      "https://static-2026.dezeen.com/uploads/2024/03/dune-part-two-patrice-vermette-production-design-sets_dezeen_2364_col_sq-191x191.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_col_2-300x200.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_sq_1-300x300.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm",
+     "source": 3,
+     "tags": "all · Design · News · Videos · Set and stage design · Trains · Film",
+     "title": "Etihad Rail transforms passenger train into sandworm ahead of Dune: Part Three release"
+    },
+    {
+     "area": "arch",
+     "at": 1797760800000,
+     "id": "net-7775d086f575f394d62ccd4c",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/01/clay-rise-templeton-ford_dezeen_2364_sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/05/the-blue-house-atelier-backlar-adaptive-reuse-sao-miguel-island-azores-portugal-architecture_dezeen_2364_sq-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/09/colar-casa-amona-mexico_dezeen_2364_col_4-852x1193.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/09/colar-casa-amona-mexico-sq_dezeen_2364_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/jiang-deng-lu-shisuo-design-office-architecture-residential-china-houses-stainless-steel_dezeen_2364_col_6-300x300.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/jiang-deng-lu-shisuo-design-office-architecture-residential-china-houses-stainless-steel_dezeen_2364_sq-300x300.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/04/studioninedots-light-house-amsterdam_dezeen_2364_col_7-852x1277.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/04/studioninedots-light-house-amsterdam-sq_dezeen_2364_col_0-852x852.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/awai-no-ya-by-shota-koga-nobuyasu-hattori-_dezeen_2364_col_6-683x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/awai-no-ya-by-shota-koga-nobuyasu-hattori-_dezeen_2364_col_sq1-300x300.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/20/top-houses-2026",
+     "source": 5,
+     "tags": "2026 review · Architecture · Residential architecture and interiors · Houses · Roundups",
+     "title": "The top 10 houses of 2026"
+    },
+    {
+     "area": "room",
+     "at": 1797674400000,
+     "id": "net-4beddcca8fcd21e74d395ded",
+     "images": [
+      "https://static-2026.dezeen.com/uploads/2026/12/sabine-marcelis-home-rotterdam-sq-1024x1024.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/sabine-marcelis-paul-cournet-home-300x300.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/05/louise-chen-paris-boat-style-apartment-cyrus-ardalan_dezeen_2364_col_2-852x1065.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/louise-chen-paris-apartment-sq-300x300.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/11/miami-beach-pied-a-terre_evan-edward_dezeen_2364_col_4-300x225.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/08/ome-dezin_lumens_dezeen_2364_col_0-852x1065.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/12/lumens-interior-design-300x300.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/01/studio-karhard-kreuzberg-apartment-berlin-berghain-style_dezeen_2364_col_20-852x639.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/04/la-casa-del-pirata-house-interiors-spain-raul-sanchez-architects_dezeen_2364_col_23-852x1093.jpg",
+      "https://static-2026.dezeen.com/uploads/2026/05/la-casa-del-pirata-house-interiors-spain-raul-sanchez-architects_dezeen_2364_col_9-852x922.jpg"
+     ],
+     "link": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review",
+     "source": 2,
+     "tags": "2026 review · all · Interiors · Yearly Reviews · Residential architecture and interiors · Apartments · Houses",
+     "title": "The top 10 home interiors of 2026"
+    },
+    {
+     "area": "arch",
+     "at": 1797619876000,
+     "id": "net-832e6975af26969aed1d5245",
+     "images": [
+      "https://design-milk.com/images/2026/12/MM-6-e1797558627455.jpg",
+      "https://design-milk.com/images/2026/12/Create-Studio-Common-Photo-e1797558282960-800x533.jpg",
+      "https://design-milk.com/images/2026/12/MM-37-800x1067.jpg",
+      "https://design-milk.com/images/2026/12/MM-11-800x533.jpg",
+      "https://design-milk.com/images/2026/12/MM-28-800x533.jpg",
+      "https://design-milk.com/images/2026/12/PSM-Portrait-800x533.jpg",
+      "https://design-milk.com/images/2026/12/Insp-1-ADM-800x1067.jpg",
+      "https://design-milk.com/images/2026/12/Insp-2-son-w-bubbles-800x1200.jpg",
+      "https://design-milk.com/images/2026/12/Insp-3-Vainguinim-800x600.jpg",
+      "https://design-milk.com/images/2026/12/Tony-portrait-800x533.jpg"
+     ],
+     "link": "https://design-milk.com/friday-five-manga-mane-create-studio",
+     "source": 1,
+     "tags": "Architecture · Main · Create Studio · India · indoor outdoor · Landscape · residential architecture · tropical",
+     "title": "Friday Five With Create Studio: A Home Shaped by Mango Trees"
+    }
+   ],
+   "guide": "从尼姆会议中心穿过建筑的街道，看到多伦多办公室里的长桌。前者把人引向不同出口，后者把人留在同一条边上。试着在图中找出能停下来交谈又不挡路的地方。",
+   "task": "画出一条直通出口的路，加一张桌子。把它摆成顺着路和横着路两种方式，判断哪种更容易停下来聊两句。",
+   "title": "一条街，一张桌，两种相遇"
+  }
+ },
+ "schema": 1,
+ "upcoming": [
+  {
+   "area": "arch",
+   "at": 1797829200000,
+   "id": "net-06c41f5410b6006449fb08bc",
+   "images": [
+    "https://static-2026.dezeen.com/uploads/2026/07/Aino-Alvar-Aalto_dezeen_2364_col_0-1024x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2025/12/Imagining-the-Future-–-through-Architecture-and-Design-Royal-Danish-Academy_dezeen_2364_col_0-852x852.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/01/dRMM-Building-from-Forests_dezeen_2364_col_0-300x300.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/02/Denise-Scott-Brown.-City.-Street.-House_dezeen_2364_col_0-852x852.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/02/PLATFORM-Simone-Brewster_dezeen_1704_col_0-300x300.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/02/Maggies-Architecture-That-Cares_dezeen_2364_col_0-300x300.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/04/Personal-Structures-2026_dezeen_2364_col_1-852x852.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/07/Aino-Alvar-Aalto_dezeen_2364_col_0-300x300.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/Ai-Weiwei-Button-Up_dezeen_2364_col_0-300x300.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/06/Architects-of-Liberation_dezeen_2364_col_0-852x852.jpg"
+   ],
+   "link": "https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026",
+   "source": 5,
+   "tags": "2026 review · all · Architecture · Design · Yearly Reviews · Events · Architecture and design events · Dezeen Events Guide",
+   "title": "The 10 best architecture and design exhibitions of 2026"
+  },
+  {
+   "area": "room",
+   "at": 1797832800000,
+   "id": "net-159b4bb9b4a4bbec09ed6af8",
+   "images": [
+    "https://static-2026.dezeen.com/uploads/2026/12/grand-cafe-do-rotterdam_dezeen_2364_sq_0-1024x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/grand-cafe-do-rotterdam_dezeen_2364_col_12-300x200.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/grand-cafe-do-rotterdam_dezeen_2364_col_13-1024x683.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/grand-cafe-do-rotterdam_dezeen_2364_col_12-1024x683.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/grand-cafe-do-rotterdam_dezeen_2364_col_0-1024x768.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/grand-cafe-do-rotterdam_dezeen_2364_col_1-1024x683.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/grand-cafe-do-rotterdam_dezeen_2364_col_2-819x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/grand-cafe-do-rotterdam_dezeen_2364_col_11-1024x683.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/grand-cafe-do-rotterdam_dezeen_2364_col_14-1024x768.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/grand-cafe-do-rotterdam_dezeen_2364_col_3-1153x1536.jpg"
+   ],
+   "link": "https://www.dezeen.com/2026/12/21/grand-cafe-do-rotterdam",
+   "source": 2,
+   "tags": "all · Interiors · Netherlands · Rotterdam · Restaurants",
+   "title": "Grand Café Do aims to recapture spirit of Rotterdam's beloved Brasserie Engels"
+  },
+  {
+   "area": "room",
+   "at": 1797833973000,
+   "id": "net-56fec7b57834a1b3c1db8dc7",
+   "images": [],
+   "link": "https://www.gooood.cn/yinwan-no-87-hotel-by-wj-studio.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 宁波 · 室内设计 · 浙江",
+   "title": "殷湾八十七号酒店，宁波 / WJ STUDIO 万境设计"
+  },
+  {
+   "area": "room",
+   "at": 1797841323000,
+   "id": "net-7b17801e4dbc37a16a179841",
+   "images": [],
+   "link": "https://www.gooood.cn/129ell-renovation-of-a-row-house-in-sabadell-by-vallribera-noray-arquitectes.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 萨瓦德尔 · 室内设计 · 巴塞罗那 · 改造",
+   "title": "129ELL联排住宅改造，西班牙 / Vallribera Noray Arquitectes"
+  },
+  {
+   "area": "room",
+   "at": 1797847302000,
+   "id": "net-8e75640125bb82136ca4da8b",
+   "images": [],
+   "link": "https://www.gooood.cn/42up-by-ar-studio-d-architectures.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · Ile-de-France · 室内设计 · 巴黎",
+   "title": "42UP：巴黎42学校垂直扩建，法国 / AR Studio d’Architectures"
+  },
+  {
+   "area": "arch",
+   "at": 1797764400000,
+   "id": "net-9226e62222cce0c16a93c28c",
+   "images": [
+    "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential-sq_dezeen_2364_col_0-1024x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential_dezeen_2364_col_17-300x225.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential_dezeen_2364_col_21-1024x724.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential_dezeen_2364_col_22-1024x724.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential_dezeen_2364_col_20-1024x724.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential_dezeen_2364_col_19-1024x683.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential_dezeen_2364_col_0-1024x683.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential_dezeen_2364_col_1-1024x683.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential_dezeen_2364_col_2-1024x683.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential_dezeen_2364_col_3-1024x683.jpg"
+   ],
+   "link": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects",
+   "source": 5,
+   "tags": "all · Architecture · Japan · Japanese architecture · Residential architecture and interiors · Tokyo · Houses · Japanese houses · IGArchitects",
+   "title": "IGArchitects stacks metal-clad boxes to create compact family home in Tokyo"
+  },
+  {
+   "area": "arch",
+   "at": 1797837277000,
+   "id": "net-9848ecda5a394371e800eb68",
+   "images": [],
+   "link": "https://www.gooood.cn/magdi-yacoub-global-heart-centre-by-foster-and-partners.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 开罗",
+   "title": "马格迪·雅各布全球心脏中心，埃及 / Foster + Partners"
+  },
+  {
+   "area": "arch",
+   "at": 1797837399000,
+   "id": "net-b8b232324c86f8cabf2b5a18",
+   "images": [],
+   "link": "https://www.gooood.cn/holographic-oceanarium-wuyi-hengshui-by-vtjz-and-vda.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 衡水 · 河北",
+   "title": "衡水武邑全息海洋馆，河北 / 维拓设计 + VDA"
+  },
+  {
+   "area": "arch",
+   "at": 1797850800000,
+   "id": "net-b94e7143be43863f2368bcef",
+   "images": [
+    "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup-sq_dezeen_2364_col_0-1024x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup_dezeen_2364_col_3-300x225.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup_dezeen_2364_col_9-1024x768.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup_dezeen_2364_col_8-1024x683.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup_dezeen_2364_col_6-1024x683.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup_dezeen_2364_col_5-1024x683.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup_dezeen_2364_col_4-1024x683.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup_dezeen_2364_col_7-1024x683.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup_dezeen_2364_col_3-1024x768.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup_dezeen_2364_col_2-1024x683.jpg"
+   ],
+   "link": "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup",
+   "source": 5,
+   "tags": "Architecture · Saudi Arabia · Sports · Football · Stadiums · Populous · 2034 FIFA World Cup Saudi Arabia",
+   "title": "Populous unveils first new Saudi World Cup stadium"
+  },
+  {
+   "area": "arch",
+   "at": 1797852600000,
+   "id": "net-bd5bf5d1ed18783256d3b39d",
+   "images": [
+    "https://static-2026.dezeen.com/uploads/2026/12/eureka-sorenson-office-and-partners-withwarmth-studio-architecture-residential-melbourne-australia-houses_dezeen_2364_sq-1024x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/eureka-sorenson-office-and-partners-withwarmth-studio-architecture-residential-melbourne-australia-houses_dezeen_2364_col_0-819x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/eureka-sorenson-office-and-partners-withwarmth-studio-architecture-residential-melbourne-australia-houses_dezeen_2364_site-1024x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/eureka-sorenson-office-and-partners-withwarmth-studio-architecture-residential-melbourne-australia-houses_dezeen_2364_plan0-1024x724.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/eureka-sorenson-office-and-partners-withwarmth-studio-architecture-residential-melbourne-australia-houses_dezeen_2364_plan1-1024x724.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/eureka-sorenson-office-and-partners-withwarmth-studio-architecture-residential-melbourne-australia-houses_dezeen_2364_section1-1024x724.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/eureka-sorenson-office-and-partners-withwarmth-studio-architecture-residential-melbourne-australia-houses_dezeen_2364_section2-1024x724.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/eureka-sorenson-office-and-partners-withwarmth-studio-architecture-residential-melbourne-australia-houses_dezeen_2364_section3-1024x724.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/eureka-sorenson-office-and-partners-withwarmth-studio-architecture-residential-melbourne-australia-houses_dezeen_2364_col_1-819x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/eureka-sorenson-office-and-partners-withwarmth-studio-architecture-residential-melbourne-australia-houses_dezeen_2364_col_2-819x1024.jpg"
+   ],
+   "link": "https://www.dezeen.com/2026/12/21/eureka-sorenson-office-withwarmth-studio",
+   "source": 5,
+   "tags": "all · Architecture · Exclusives · Residential architecture and interiors · Metal · Courtyards · Houses · Corrugated metal · Melbourne · Australian houses · White houses",
+   "title": "Steel-clad home in Melbourne deliberately \"gives little to the street\""
+  },
+  {
+   "area": "arch",
+   "at": 1797834383000,
+   "id": "net-c949abcc4bd7a193c4771226",
+   "images": [],
+   "link": "https://www.gooood.cn/turku-music-centre-fuuga-by-pes-architects.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 图尔库",
+   "title": "图尔库Fuuga音乐中心，芬兰 / PES-Architects"
+  },
+  {
+   "area": "more",
+   "at": 1797844005000,
+   "id": "net-d18872aa8c104bffbab6464a",
+   "images": [],
+   "link": "https://www.gooood.cn/ju-bubble-park-by-hid-landscape-architecture.htm",
+   "source": 7,
+   "tags": "景观|Landscape · 宜昌 · 湖北",
+   "title": "JU橘•气泡公园，湖北宜昌 / HID翰地景观"
+  },
+  {
+   "area": "room",
+   "at": 1797847200000,
+   "id": "net-db60a13470c5af28bf77f56a",
+   "images": [
+    "https://static-2026.dezeen.com/uploads/2026/12/louise-chen-paris-apartment-sq-1024x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/05/backrooms-danny-vermette-interview-behind-the-scenes-design_dezeen_1704_sq-852x852.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/03/caquinhos-apartment_cota760-arquitetura_dezeen_2364_col_10-852x1278.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/03/caquinhos-apartment_cota760-arquitetura_dezeen_sq1-852x852.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/05/louise-chen-paris-boat-style-apartment-cyrus-ardalan_dezeen_2364_col_2-852x1065.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/louise-chen-paris-apartment-sq-300x300.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/01/stars-bar-new-york-studio-valle-de-valle_dezeen_2364_col_0-852x1278.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/01/stars-bar-new-york-studio-valle-de-valle_dezeen_2364_sq-852x852.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/01/ecru-season-season-taipei-patisserie_dezeen_2364_col_13-852x1136.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/01/ecru-season-season-taipei-patisserie-sq_dezeen_2364_col_1-852x852.jpg"
+   ],
+   "link": "https://www.dezeen.com/2026/12/21/best-interiors-2026-review",
+   "source": 2,
+   "tags": "2026 review · all · Interiors · Yearly Reviews · Roundups",
+   "title": "The best interiors of 2026"
+  },
+  {
+   "area": "room",
+   "at": 1797846262000,
+   "id": "net-ecd63a071bc66ec834d36e7b",
+   "images": [],
+   "link": "https://www.gooood.cn/mira-earth-studios-by-juniette-bermudez-studio.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 瓜达卢佩谷 · 下加利福尼亚 · 室内设计",
+   "title": "Mira Earth Studios精品酒店，墨西哥 / Juniette Bermúdez Studio"
+  },
+  {
+   "area": "room",
+   "at": 1797826346000,
+   "id": "net-efed6e7d757a2ed8903e1c12",
+   "images": [],
+   "link": "https://www.gooood.cn/oscuro-ramen-bar-by-garcia-de-alba-ponce-arquitectos-and-isaac-camhi.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 墨西哥城 · 室内设计",
+   "title": "Oscuro拉面吧，墨西哥 / Garcia de Alba + Ponce Arquitectos + Isaac Camhi"
+  },
+  {
+   "area": "room",
+   "at": 1797842016000,
+   "id": "net-f3e9298e0c1231c1534b2df4",
+   "images": [],
+   "link": "https://www.gooood.cn/muuke-space-by-xiaohui-design-studio.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 室内设计 · 德清 · 浙江 · 湖州",
+   "title": "新笋艺术空间，浙江德清 / 晓辉设计工作室"
+  }
+ ]
+}

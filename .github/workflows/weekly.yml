@@ -1,0 +1,29 @@
+name: Weekly design digest
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [publish.py, test_publish.py, .github/workflows/weekly.yml]
+  schedule:
+    - cron: '17 0,6,12,18 * * *'
+    - cron: '0,35 10 * * 0'
+permissions:
+  contents: write
+concurrency:
+  group: magazine
+  cancel-in-progress: false
+jobs:
+  publish:
+    timeout-minutes: 8
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - run: python3 -m unittest
+      - run: python3 publish.py
+      - name: Save updated index
+        run: |
+          git add -- index.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Update design links and Sunday archive"
+            git push origin HEAD:main
+          fi
