@@ -11,7 +11,7 @@ class Weekly(unittest.TestCase):
         data={"issues":{},"upcoming":[]}
         for week in range(11):
             t=now+dt.timedelta(weeks=week)
-            row=lambda i: dict(id=str(week)+"-"+str(i),area="arch",images=[],at=int(t.timestamp()*1000),title="Light",tags="")
+            row=lambda i: dict(id=str(week)+"-"+str(i),area="arch",images=[],at=int(t.timestamp()*1000),title="Light "+str(week),tags="")
             rows=[row(1),row(2),row(1)]
             merge(data,rows,t-dt.timedelta(seconds=1))
             self.assertEqual(len(data["issues"]),week)
@@ -19,6 +19,7 @@ class Weekly(unittest.TestCase):
             merge(data,[row(3)],t)
             self.assertEqual(len(data["issues"]),week+1)
             self.assertEqual(len(data["issues"][period(t)]["entries"]),2)
+        self.assertEqual(len({ed["title"] for ed in data["issues"].values()}),11)
         self.assertEqual(data["issues"]["2026-12-20"]["entries"][0]["id"],"0-1")
     def test_external(self):
         with self.assertRaises(ValueError):parse(1,b"<!DOCTYPE rss>")

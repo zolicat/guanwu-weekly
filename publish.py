@@ -57,7 +57,8 @@ def heading(entries, day):
         if re.search(pattern, a["title"]+" "+a["tags"], re.I):
             second=next((x for x in entries[1:] if x["area"]!=a["area"]),entries[1])
             compare={"stage":"看舞台与展陈时，想象撤去主要道具后还剩下哪些方向提示。","room":"看室内项目时，把视点降低到坐姿高度，再判断空间边界。","arch":"看建筑项目时，退到街对面，比较远近两个尺度下的入口。","more":"观察一处做工，想象它被放大到建筑尺度的样子。"}
-            return {"title": title,"guide":guide+" "+compare[second["area"]],"task":task}
+            other=second["title"]
+            return {"title": title, "guide": guide+" 对照本期的《"+other+"》。"+compare[second["area"]],"task":task}
 
 def select(group):
     def rank(x):
@@ -89,7 +90,10 @@ def merge(index, items, now):
         if len(group)<2:
             continue
         entries = select(group)
-        issues[day] = {**heading(entries,day),"entries":entries,"backfill":(now-closing).days>=1}
+        text=heading(entries,day)
+        if any(ed["title"]==text["title"] for ed in issues.values()):
+            text["title"]+=" · "+entries[0]["title"]
+        issues[day] = {**text,"entries":entries,"backfill":(now-closing).days>=1}
     index["upcoming"] = sorted(pending,key=lambda x:x["id"])
     return index
 
@@ -125,7 +129,9 @@ def parse(i, data):
             area="stage"
         content=item.findtext("{*}encoded") or ""
         pictures=re.findall(r'''(?i)<img\b[^>]{0,5000}?\ssrc\s*=\s*["'](https://[^"'\s<>]{1,1024})["']''',content)
-        links=list(dict.fromkeys(p for p in pictures if picture(p)))[:10]
+        links=list(dict.fromkeys(p for p in pictures if picture(p)))
+        large=[p for p in links if not re.search(r"-(?:[12]?\d\d|3\d\d)x(?:[12]?\d\d|3\d\d)\.",p)]
+        links=(large or links)[:16]
         rows.append(dict(id="net-"+hashlib.sha256(link.encode()).hexdigest()[:24],source=i,area=area,
                          title=title,at=int(when*1000),link=link,tags=tags,images=links))
     return rows
