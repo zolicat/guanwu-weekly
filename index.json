@@ -2413,6 +2413,16 @@
   },
   {
    "area": "arch",
+   "at": 1798072228000,
+   "id": "net-1df9a81167b29b5e19422024",
+   "images": [],
+   "link": "https://www.gooood.cn/settlers-by-diwersy-weimar-bda-with-verena-zeller.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 康斯坦茨 · 改造",
+   "title": "Settlers联排住宅改造，德国 / DIWERSY WEIMAR BDA + Verena Zeller"
+  },
+  {
+   "area": "arch",
    "at": 1797909589000,
    "id": "net-213c5036392914dca6e471e5",
    "images": [],
@@ -2469,6 +2479,16 @@
    "source": 7,
    "tags": "建筑|Architecture · 室内设计 · 湖南 · 长沙",
    "title": "听地方Tīng圭塘河店，长沙 / 寮下建筑工作室"
+  },
+  {
+   "area": "room",
+   "at": 1798072215000,
+   "id": "net-3a7d4a60b6227545dad89571",
+   "images": [],
+   "link": "https://www.gooood.cn/a-red-exhibition-visionaria-2026-by-out-architecture.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 佩斯卡拉 · 室内设计 · 红色",
+   "title": "一场红色的展览——Visionaria 2026，意大利 / OUT Architecture"
   },
   {
    "area": "room",
@@ -2534,6 +2554,26 @@
    "title": "殷湾八十七号酒店，宁波 / WJ STUDIO 万境设计"
   },
   {
+   "area": "more",
+   "at": 1798085619000,
+   "id": "net-5f8d5d1fd65462db69be31b4",
+   "images": [],
+   "link": "https://www.gooood.cn/renovation-of-celebration-square-at-dishui-lake-lingang-by-weimar-group.htm",
+   "source": 7,
+   "tags": "景观|Landscape · 上海",
+   "title": "临港滴水湖庆典广场改造，上海 / 魏玛设计"
+  },
+  {
+   "area": "room",
+   "at": 1798084592000,
+   "id": "net-6485e876d86f0ecb3d050bfe",
+   "images": [],
+   "link": "https://www.gooood.cn/yingmi-tavern-chengdu-by-young-design.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 四川 · 室内设计 · 成都",
+   "title": "硬米酒馆，成都 / YOUNG 本样设计"
+  },
+  {
    "area": "room",
    "at": 1797899429000,
    "id": "net-6ea016bad2db48f8617e5d25",
@@ -2542,6 +2582,43 @@
    "source": 7,
    "tags": "建筑|Architecture · 室内设计 · 改造 · 蒙特利尔",
    "title": "Hoogan et Beaufort餐厅改造，加拿大 / APPAREIL Architecture"
+  },
+  {
+   "area": "room",
+   "at": 1798092000000,
+   "id": "net-754b3a81c3db0e246974c7d3",
+   "images": [
+    "https://static-2026.dezeen.com/uploads/2026/12/nomad-singapore-woha-kevin-kline-design_dezeen_2364_col_sq-1024x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/nomad-singapore-woha-kevin-kline-design_dezeen_2364_col_7-819x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/nomad-singapore-woha-kevin-kline-design_dezeen_2364_col_0-768x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/nomad-singapore-woha-kevin-kline-design_dezeen_2364_col_4-768x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/nomad-singapore-woha-kevin-kline-design_dezeen_2364_col_2-819x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/nomad-singapore-woha-kevin-kline-design_dezeen_2364_col_8-1152x1536.jpg"
+   ],
+   "link": "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors",
+   "source": 2,
+   "tags": "all · Interiors · Singapore · Hotels · NoMad Hotels",
+   "title": "NoMad Singapore targets lifestyle travellers with art-filled interiors"
+  },
+  {
+   "area": "arch",
+   "at": 1798084907000,
+   "id": "net-75b5211c0dd8210bbe5d2b04",
+   "images": [],
+   "link": "https://www.gooood.cn/black-bridge-cabin-wild-cabin-143-by-wiki-world-and-merryda.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 小而美的住宅 · 河南 · 郑州",
+   "title": "[荒野之家 #143] 乌有乡，郑州 / 个个世界 Wiki World + 湖北联投美悦达酒店管理集团"
+  },
+  {
+   "area": "room",
+   "at": 1798072246000,
+   "id": "net-797d9ad1618a4ec28bac5e35",
+   "images": [],
+   "link": "https://www.gooood.cn/carazo-office-by-carazo-arquitectura.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 圣何塞 · 室内设计 · 小而美的办公空间",
+   "title": "Carazo办公室，哥斯达黎加 / Carazo Arquitectura"
   },
   {
    "area": "room",
@@ -2678,6 +2755,16 @@
   },
   {
    "area": "arch",
+   "at": 1798072204000,
+   "id": "net-a2d48774abc832a933c05192",
+   "images": [],
+   "link": "https://www.gooood.cn/gabonsa-pavilion-by-kaiserslautern-university-of-applied-sciences-gans-anders-and-bonanza.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 景观|Landscape · 因斯布鲁克 · 蒂罗尔",
+   "title": "Gabonsa音乐节展亭，奥地利 / Kaiserslautern University of Applied Sciences + Gans Anders + Bonanza"
+  },
+  {
+   "area": "arch",
    "at": 1797905102000,
    "id": "net-a9d3be5c1a64d02c1e07f5a4",
    "images": [],
@@ -2807,6 +2894,16 @@
   },
   {
    "area": "arch",
+   "at": 1798072235000,
+   "id": "net-cc47671d983223ef0ff447ef",
+   "images": [],
+   "link": "https://www.gooood.cn/diario-de-noticias-by-contacto-atlantico.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 里斯本",
+   "title": "《新闻日报》大楼改造，葡萄牙 / Contacto Atlântico"
+  },
+  {
+   "area": "arch",
    "at": 1797921899000,
    "id": "net-ce49bba253451e71257a4fa8",
    "images": [],
@@ -2874,6 +2971,16 @@
    "title": "Damien Blumetti builds on Sarasota architecture legacy with raised waterfront house"
   },
   {
+   "area": "arch",
+   "at": 1798086492000,
+   "id": "net-de47c626f1fc87dbe70c1df3",
+   "images": [],
+   "link": "https://www.gooood.cn/duonos-kalnas-housing-by-g-natkevicius-partners.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 维尔纽斯",
+   "title": "Duonos Kalnas 住宅群，维尔纽斯 / G.Natkevicius & Partners"
+  },
+  {
    "area": "more",
    "at": 1797913758000,
    "id": "net-e4f037a98fa20925e7c616a0",
@@ -2926,6 +3033,16 @@
    "source": 7,
    "tags": "建筑|Architecture · 室内设计 · 德清 · 浙江 · 湖州",
    "title": "新笋艺术空间，浙江德清 / 晓辉设计工作室"
+  },
+  {
+   "area": "more",
+   "at": 1798080440000,
+   "id": "net-f8b403ec66d072a4df37ea3d",
+   "images": [],
+   "link": "https://www.gooood.cn/the-nest-of-saint-francis-by-kengo-kuma-associates.htm",
+   "source": 7,
+   "tags": "景观|Landscape · 阿西西 · 翁布里亚",
+   "title": "圣方济各之巢，意大利 / 隈研吾建筑都市设计事务所"
   },
   {
    "area": "arch",
