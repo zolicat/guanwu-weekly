@@ -2633,6 +2633,16 @@
   },
   {
    "area": "room",
+   "at": 1798610871000,
+   "id": "net-25bb55528725de7f77770b52",
+   "images": [],
+   "link": "https://www.gooood.cn/contrada-lesi-by-masaai-studio.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 博斯科基耶萨诺瓦 · 威尼托 · 室内设计 · 维罗纳",
+   "title": "Contrada Lesi 乡居改造，意大利 / MASAAI studio"
+  },
+  {
+   "area": "room",
    "at": 1798417827000,
    "id": "net-2bd080c09a79b648b9cc575e",
    "images": [],
@@ -2794,6 +2804,56 @@
   },
   {
    "area": "arch",
+   "at": 1798605663000,
+   "id": "net-8201b3663cc38b663ad51f16",
+   "images": [],
+   "link": "https://www.gooood.cn/knoxville-green-by-steiner-architecture-ff.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 萨尔茨堡州 · 采尔湖畔",
+   "title": "Knoxville Green住宅，采尔湖畔 / Steiner Architecture ff"
+  },
+  {
+   "area": "room",
+   "at": 1798610954000,
+   "id": "net-8737970c11a2510f77631ea7",
+   "images": [],
+   "link": "https://www.gooood.cn/parea-by-studio-modijefsky.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 北荷兰省 · 室内设计 · 阿姆斯特丹",
+   "title": "Parea餐厅，荷兰 / Studio Modijefsky"
+  },
+  {
+   "area": "room",
+   "at": 1798590632000,
+   "id": "net-89c8b39f283da36ab5204476",
+   "images": [],
+   "link": "https://www.gooood.cn/villa-moira-by-abraham-john-architects.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 莫伊拉 · 果阿邦 · 室内设计 · 小而美的住宅",
+   "title": "Moira别墅，印度 / Abraham John Architects"
+  },
+  {
+   "area": "arch",
+   "at": 1798595841000,
+   "id": "net-8f3cf5cb73422f237bb4159e",
+   "images": [],
+   "link": "https://www.gooood.cn/review-of-the-year-goooods-monthly-most-popular-articles-of-2026.htm",
+   "source": 7,
+   "tags": "合集|Archive · 建筑|Architecture · 景观|Landscape · 设计|Design · 2026年度回顾 · 年度总结",
+   "title": "2026谷德网站人气榜｜每月前三，共36个作品"
+  },
+  {
+   "area": "arch",
+   "at": 1798600272000,
+   "id": "net-910d81ee38ac3af301c0ae4e",
+   "images": [],
+   "link": "https://www.gooood.cn/interstice-house-by-core-design-workshop.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 吉隆坡 · 小而美的住宅 · 改造",
+   "title": "间隙住宅，马来西亚 / Core Design Workshop"
+  },
+  {
+   "area": "arch",
    "at": 1798531512000,
    "id": "net-94d504c0e2da9379ebf8d626",
    "images": [],
@@ -2887,6 +2947,16 @@
    "title": "Montisión住宅，帕尔马 / Jordi Herrero Arquitectos"
   },
   {
+   "area": "arch",
+   "at": 1798590609000,
+   "id": "net-beaa6002487ad1730a832fc0",
+   "images": [],
+   "link": "https://www.gooood.cn/stag-beetle-by-beef-architekti.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 布拉迪斯拉发 · 小而美的住宅",
+   "title": "锹甲住宅，斯洛伐克 / BEEF ARCHITEKTI"
+  },
+  {
    "area": "room",
    "at": 1798504223000,
    "id": "net-c39b2cc5b2931b0cc3a44771",
@@ -2895,6 +2965,16 @@
    "source": 7,
    "tags": "建筑|Architecture · 多伦多 · 室内设计",
    "title": "Hay Sushi寿司餐厅，多伦多 / Odami"
+  },
+  {
+   "area": "arch",
+   "at": 1798610903000,
+   "id": "net-c46c7e9b7840474254a31cc7",
+   "images": [],
+   "link": "https://www.gooood.cn/taitaan-restaurant-by-unknown-surface-studio.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 曼谷",
+   "title": "TAITAAN 餐厅，泰国 / Unknown Surface Studio"
   },
   {
    "area": "arch",
