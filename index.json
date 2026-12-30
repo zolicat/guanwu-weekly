@@ -2585,6 +2585,16 @@
  "schema": 1,
  "upcoming": [
   {
+   "area": "more",
+   "at": 1798613790000,
+   "id": "net-025917f73d407667d25f5c0a",
+   "images": [],
+   "link": "https://www.gooood.cn/baithak-by-sophia-taillet.htm",
+   "source": 7,
+   "tags": "景观|Landscape · 艺术|Art · 新德里 · 德里",
+   "title": "Baithak会客室装置，印度 / Sophia Taillet"
+  },
+  {
    "area": "arch",
    "at": 1798369200000,
    "id": "net-0c2d1690aff4281e3ec8a511",
@@ -2620,6 +2630,33 @@
    "source": 7,
    "tags": "建筑|Architecture · 雅加达 · 室内设计",
    "title": "Estica展厅，印度尼西亚 / K-Thengono Design Studio"
+  },
+  {
+   "area": "arch",
+   "at": 1798617600000,
+   "id": "net-1959c1b9324353a37147e979",
+   "images": [
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames-sq_dezeen_2364_col_0-1024x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_51-768x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_48-1152x1536.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_49-1024x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_50-1152x1536.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_42-1024x768.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_41-1024x768.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_40-1024x768.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_39-1024x768.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_38-1024x768.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_37-1152x1536.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_35-1152x1536.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_33-1152x1536.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_32-1024x768.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_27-1024x768.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames_dezeen_2364_col_26-1024x768.jpg"
+   ],
+   "link": "https://www.dezeen.com/2026/12/30/fishermans-lodge-will-gamble-pub-thames-refurbishment",
+   "source": 5,
+   "tags": "all · Architecture · Residential architecture and interiors · UK · Houses · Renovations · British houses · Residential conversions · Will Gamble Architects",
+   "title": "Will Gamble Architects adds glass extension to former Thames-side pub"
   },
   {
    "area": "room",
@@ -2751,6 +2788,33 @@
    "source": 7,
    "tags": "建筑|Architecture · 橙色 · 德黑兰 · 小而美的住宅",
    "title": "Middle Envelope公寓，伊朗 / CROSS Architecture"
+  },
+  {
+   "area": "arch",
+   "at": 1798628400000,
+   "id": "net-6798b4ab4df992d5e39ab3e0",
+   "images": [
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_sq2-1024x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_lower_ground-1024x724.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_ground-1024x724.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_col_1-819x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_col_2-1024x819.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_col_3-1024x819.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_col_4-819x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_col_5-819x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_col_6-819x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_col_7-819x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_col_8-1024x819.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_col_9-819x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_col_10-1024x819.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_col_11-819x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_col_12-819x1024.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_col_13-819x1024.jpg"
+   ],
+   "link": "https://www.dezeen.com/2026/12/30/wadhal-max-radford-stepwell-house",
+   "source": 5,
+   "tags": "all · Architecture · London · Residential architecture and interiors · UK · England · Houses · Galleries · Renovations · Wadhal",
+   "title": "Wadhal and Max Radford revamp London home with recurring steel-mesh details"
   },
   {
    "area": "arch",
@@ -2975,6 +3039,35 @@
    "source": 7,
    "tags": "建筑|Architecture · 曼谷",
    "title": "TAITAAN 餐厅，泰国 / Unknown Surface Studio"
+  },
+  {
+   "area": "arch",
+   "at": 1798618444000,
+   "id": "net-c862ac8c3633ea88b91e0910",
+   "images": [],
+   "link": "https://www.gooood.cn/bulwary-praskie-by-bbgk-architekci.htm",
+   "source": 7,
+   "tags": "建筑|Architecture · 马佐夫舍省 · 华沙",
+   "title": "Bulwary Praskie 住宅区，波兰 / BBGK Architekci"
+  },
+  {
+   "area": "arch",
+   "at": 1798625700000,
+   "id": "net-d813355bff0055a3e0d423e1",
+   "images": [
+    "https://static-2026.dezeen.com/uploads/2026/09/mad-lucas-museum-finals_dezeen_2364_sq2-852x852.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/07/snohetta-roosevelt-library-north-dakota_dezeen_2364_sq-852x852.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/03/new-museum-extension-new-york-city-oma_dezeen_2364_sq_0-852x852.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/09/williams-tsien-obama-presidential-center-chicago_dezeen_sq-2364-1704x1276-1-852x852.jpg",
+    "https://static-2026.dezeen.com/uploads/2025/06/david-geffen-galleries-lacma-los-angeles-peter-zumthor_dezeen_2364_sq-1-852x852.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/08/highmark-stadium-new-york-buffalo-bills_dezeen_2364_sq-1-852x852.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/03/soil-rose-brooklyn-apartments-tankhouse_dezeen_2364_col_0-852x682.jpg",
+    "https://static-2026.dezeen.com/uploads/2026/09/herzog-de-meuron-amherst-student-center_dezeen_2364_sq-852x852.jpg"
+   ],
+   "link": "https://www.dezeen.com/2026/12/30/most-significant-us-buildings-2026-review",
+   "source": 5,
+   "tags": "2026 review · all · Architecture · Yearly Reviews · USA · Roundups",
+   "title": "The 10 most significant US buildings of 2026"
   },
   {
    "area": "arch",
